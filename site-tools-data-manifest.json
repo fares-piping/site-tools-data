@@ -1,0 +1,29 @@
+{
+  "pack": "site-tools-data",
+  "format": "base64-gzip-parts",
+  "parts": [
+    {
+      "file": "site-tools-data.json.gz.b64.part01",
+      "bytes": 2156916,
+      "sha256": "52efe8632b03ca9524bc204233d7243f33d258a04c79444bd2c423affb4f5d14"
+    },
+    {
+      "file": "site-tools-data.json.gz.b64.part02",
+      "bytes": 2156916,
+      "sha256": "a49d1138bae2bfbdeff54faf826e124031e9c71a7baffe201ec9b0f75ed719e0"
+    },
+    {
+      "file": "site-tools-data.json.gz.b64.part03",
+      "bytes": 2156916,
+      "sha256": "34f3f2ed13c2775782a5b3a59963987b5d609859f1e3c11335b61d3be8dcd386"
+    },
+    {
+      "file": "site-tools-data.json.gz.b64.part04",
+      "bytes": 2156916,
+      "sha256": "d26d803077edbd147c712508ea80e8d036763240fbc17ea8eb93aa74c8b2ffed"
+    }
+  ],
+  "b64_bytes": 8627664,
+  "gz_bytes": 6386711,
+  "gz_sha256": "7d186af448f5ac71c78a5f325985a76b21b52e788b228f205ec7851f08a6075e"
+}
