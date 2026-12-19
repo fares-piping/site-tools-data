@@ -7,7 +7,7 @@
   <title>موقف - Status</title>
   <style>
     :root {
-      --bg: #efeae2;
+      --bg: #eef1f5;
       --surface: #ffffff;
       --surface-soft: #f0f2f5;
       --surface-hover: #e7f8f3;
@@ -18,15 +18,15 @@
       --navy: #0f172a;
       --navy-2: #1e293b;
       --navy-3: #334155;
-      --accent: #00a884;
-      --accent-dark: #008069;
-      --accent-soft: #d9fdd3;
-      --teal: #00a884;
-      --teal-soft: #d9fdd3;
-      --green: #008069;
-      --green-bg: #d9fdd3;
+      --accent: #1d6fb8;
+      --accent-dark: #155a94;
+      --accent-soft: #dbeafe;
+      --teal: #1d6fb8;
+      --teal-soft: #dbeafe;
+      --green: #155a94;
+      --green-bg: #dbeafe;
       --green-border: #a6e9c4;
-      --green-text: #008069;
+      --green-text: #155a94;
       --amber: #b8860b;
       --amber-bg: #fff5c4;
       --amber-border: #ecd98a;
@@ -36,15 +36,15 @@
       --red-border: #f5bcbc;
       --red-text: #c62828;
       --neutral-bg: #f0f2f5;
-      --neutral-text: #667781;
+      --neutral-text: #5b6b7c;
       --purple: #7c3aed;
       --purple-bg: #f5f3ff;
       --purple-border: #ddd6fe;
       --purple-text: #5b21b6;
-      --text: #111b21;
-      --text-2: #667781;
-      --text-3: #667781;
-      --text-muted: #667781;
+      --text: #16202b;
+      --text-2: #5b6b7c;
+      --text-3: #5b6b7c;
+      --text-muted: #5b6b7c;
       --row-issued-bg: rgba(217, 253, 211, 0.35);
       --row-partial-bg: rgba(255, 245, 196, 0.45);
       --row-sel-bg: rgba(0, 168, 132, 0.12);
@@ -58,23 +58,23 @@
       --shadow-lg: 0 10px 26px rgba(17, 27, 33, 0.14);
       --radius: 12px;
       --radius-sm: 10px;
-      --font-sans: "Segoe UI", Tahoma, system-ui, Arial, sans-serif;
+      --font-sans: Roboto, "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, Arial, sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
 
     [data-theme="dark"] {
-      --bg: #0b141a;
-      --surface: #202c33;
-      --surface-soft: #2a3942;
+      --bg: #0d141b;
+      --surface: #16212c;
+      --surface-soft: #1d2b38;
       --surface-hover: #263842;
-      --tab-bg: #111b21;
-      --input-bg: #2a3942;
-      --border: #2a3942;
+      --tab-bg: #16202b;
+      --input-bg: #1d2b38;
+      --border: #1d2b38;
       --border-strong: #3b4d58;
-      --navy: #e9edef;
+      --navy: #e6edf3;
       --navy-2: #d1d7db;
       --navy-3: #aebac1;
-      --accent: #00a884;
+      --accent: #1d6fb8;
       --accent-dark: #53bdab;
       --accent-soft: #005c4b;
       --teal: #53bdab;
@@ -91,21 +91,21 @@
       --red-bg: #4a2a2a;
       --red-border: #733c3c;
       --red-text: #f28b82;
-      --neutral-bg: #2a3942;
-      --neutral-text: #8696a0;
+      --neutral-bg: #1d2b38;
+      --neutral-text: #93a5b8;
       --purple: #b794f4;
       --purple-bg: rgba(139, 92, 246, 0.18);
       --purple-border: rgba(139, 92, 246, 0.4);
       --purple-text: #ddd6fe;
-      --text: #e9edef;
-      --text-2: #8696a0;
-      --text-3: #8696a0;
-      --text-muted: #8696a0;
+      --text: #e6edf3;
+      --text-2: #93a5b8;
+      --text-3: #93a5b8;
+      --text-muted: #93a5b8;
       --row-issued-bg: rgba(0, 92, 75, 0.25);
       --row-partial-bg: rgba(59, 52, 24, 0.35);
       --row-sel-bg: rgba(0, 168, 132, 0.2);
-      --th-bg: #2a3942;
-      --td-border: #2a3942;
+      --th-bg: #1d2b38;
+      --td-border: #1d2b38;
       --alert-bg: #3b3418;
       --alert-border: #5c5326;
       --alert-text: #f0d98a;
@@ -126,7 +126,8 @@
       background: var(--bg);
       color: var(--text);
       font-family: var(--font-sans);
-      font-size: 15px;
+      font-style: normal;
+      font-size: 14px;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
@@ -2144,6 +2145,102 @@
       .scard-kv-grid { grid-template-columns: 1fr 1fr; }
     }
 
+
+    /* === 2.1.0: calm navy/slate/blue palette, denser layout === */
+    :root {
+      --bg:#eef1f5; --surface:#ffffff; --surface-soft:#f1f5f9; --surface-hover:#eaf1f8;
+      --tab-bg:#dbe3ec; --input-bg:#ffffff; --border:#d7dee7; --border-strong:#b3c1d1;
+      --accent:#1d6fb8; --accent-dark:#155a94; --accent-soft:#dbeafe; --teal:#1d6fb8; --teal-soft:#dbeafe;
+      --green:#177245; --green-bg:#dcf2e3; --green-border:#a7d8b8; --green-text:#145c38;
+      --amber:#92600a; --amber-bg:#fdf0d5; --amber-border:#ecd29a; --amber-text:#7a5208;
+      --red:#b42318; --red-bg:#fde8e5; --red-border:#f3b8b0; --red-text:#a31f15;
+      --neutral-bg:#eef2f6; --neutral-text:#5b6b7c;
+      --purple:#6d4fc2; --purple-bg:#efeafd; --purple-border:#d3c6f5; --purple-text:#553a9e;
+      --text:#16202b; --text-2:#5b6b7c; --text-3:#71839a; --text-muted:#5b6b7c;
+      --row-issued-bg:rgba(23,114,69,.07); --row-partial-bg:rgba(217,164,32,.13); --row-sel-bg:rgba(29,111,184,.12);
+      --th-bg:#eef2f6; --td-border:#dde5ee; --alert-bg:#fdf0d5; --alert-border:#ecd29a; --alert-text:#7a5208;
+      --radius:10px; --radius-sm:8px;
+    }
+    [data-theme="dark"] {
+      --bg:#0d141b; --surface:#16212c; --surface-soft:#1d2b38; --surface-hover:#213444;
+      --tab-bg:#101a24; --input-bg:#1d2b38; --border:#26384a; --border-strong:#38506a;
+      --accent:#4da3e8; --accent-dark:#7dbcec; --accent-soft:#173a56; --teal:#4da3e8; --teal-soft:#173a56;
+      --green:#5cc98a; --green-bg:#123626; --green-border:#1f5c3d; --green-text:#7fd8a4;
+      --amber:#e8c476; --amber-bg:#3a2f14; --amber-border:#5f4d20; --amber-text:#e8c476;
+      --red:#f08a7d; --red-bg:#3d1f1c; --red-border:#63322c; --red-text:#f2a198;
+      --neutral-bg:#1d2b38; --neutral-text:#93a5b8;
+      --purple:#b79df0; --purple-bg:rgba(109,79,194,.2); --purple-border:rgba(183,157,240,.45); --purple-text:#d6c8fa;
+      --text:#e6edf3; --text-2:#93a5b8; --text-3:#7e93a9; --text-muted:#93a5b8;
+      --row-issued-bg:rgba(23,114,69,.18); --row-partial-bg:rgba(217,164,32,.14); --row-sel-bg:rgba(77,163,232,.2);
+      --th-bg:#1d2b38; --td-border:#26384a; --alert-bg:#3a2f14; --alert-border:#5f4d20; --alert-text:#e8c476;
+    }
+    html, body { font-size:14px; line-height:1.4; font-style:normal; }
+    *, *::before, *::after { font-style:normal; }
+    .num, .ltr { unicode-bidi:isolate; }
+    .piping-bg { opacity:.035; }
+    [data-theme="dark"] .piping-bg { opacity:.05; }
+    .container { padding:12px; }
+    .header-inner { padding:8px 14px; }
+    .brand-logo-wrap { width:44px; height:44px; border-radius:11px; }
+    .brand-title { font-size:16.5px; }
+    .nav-card { padding:9px 12px; min-height:46px; }
+    .search-panel { padding:12px; }
+    .stats-grid { display:none !important; }
+    .toolbar { gap:8px; margin-bottom:8px; }
+    .filter-pill, .paintable-toggle { min-height:34px; padding:5px 11px; font-size:12.5px; }
+    .btn-sm { min-height:36px; padding:6px 12px; font-size:12.5px; }
+    .results-summary-bar { padding:7px 11px; font-size:12.5px; margin-bottom:8px; }
+    .data-table th, .data-table td { padding:6px 8px; font-size:13px; }
+    .item-card { padding:10px; }
+    .card-grid { gap:6px 12px; }
+    .acc-list { gap:6px; }
+    .acc-head { padding:8px 10px; gap:8px; }
+    .acc-code { font-size:14px; gap:6px; }
+    .acc-barcode-sub { font-size:12px; }
+    .acc-meta { font-size:12px; margin-top:3px; gap:3px 10px; }
+    .acc-badges { gap:5px; margin-top:4px; }
+    .acc-progress { height:6px; margin-top:6px; }
+    .acc-body { padding:8px 10px 10px; }
+    .acc-chk-box { min-width:40px; min-height:40px; }
+    .spill { padding:2px 8px; font-size:12px; }
+    .scard { padding:10px; }
+    .scard-title { font-size:15px; }
+    .scard-kv-grid { gap:7px 14px; }
+    .scard-k { font-size:11.5px; }
+    .scard-v { font-size:13.5px; }
+    .scard-det > summary { min-height:40px; padding:8px 10px; font-size:13px; }
+    .scard-tbl th, .scard-tbl td { padding:4px 7px; font-size:12.5px; }
+    .nav-chip-row { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+    .nav-chip {
+      display:inline-flex; align-items:center; gap:5px; max-width:100%;
+      min-height:32px; padding:4px 10px; border-radius:999px;
+      border:1.5px solid var(--accent); background:var(--accent-soft); color:var(--accent-dark);
+      font-size:11.5px; font-weight:700; cursor:pointer; direction:ltr; unicode-bidi:isolate;
+      overflow-wrap:anywhere; text-align:left;
+    }
+    .nav-chip:hover { background:var(--surface-hover); }
+    .nav-chip .nav-chip-lbl { direction:rtl; font-weight:800; }
+    .paint-chip {
+      display:inline-block; padding:1px 8px; border-radius:999px; font-size:11.5px; font-weight:800;
+      background:var(--neutral-bg); color:var(--text); border:1px solid var(--border-strong);
+      direction:ltr; unicode-bidi:isolate;
+    }
+    .paint-chip.warn { background:var(--amber-bg); color:var(--amber-text); border-color:var(--amber-border); }
+    .data-warn { color:var(--amber-text); font-weight:700; font-size:11.5px; margin-top:3px; }
+    .tp-timeline { list-style:none; display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:4px 16px; margin:2px 0 8px; }
+    .tp-timeline li { display:flex; align-items:baseline; gap:7px; font-size:12.5px; padding:3px 0; border-bottom:1px dashed var(--border); }
+    .tp-timeline .tl-dot { flex:0 0 auto; width:9px; height:9px; border-radius:50%; background:var(--border-strong); align-self:center; }
+    .tp-timeline li.done .tl-dot { background:var(--green); }
+    .tp-timeline li.next .tl-dot { background:var(--amber); }
+    .tp-timeline .tl-name { flex:1; min-width:0; color:var(--text); font-weight:600; }
+    .tp-timeline li.pending .tl-name { color:var(--text-2); font-weight:500; }
+    .tp-timeline .tl-date { font-family:var(--font-mono); direction:ltr; unicode-bidi:isolate; color:var(--text-2); font-size:12px; }
+    .tp-timeline li.done .tl-date { color:var(--green-text); font-weight:700; }
+    @media (max-width:600px) {
+      .container { padding:9px; }
+      .acc-head { padding:8px; }
+      .tp-timeline { grid-template-columns:1fr; }
+    }
   </style>
 </head>
 <body>
@@ -2253,6 +2350,23 @@
     <div class="app-update-inner">
       <span id="appUpdateText"></span>
       <button type="button" class="btn btn-primary btn-sm" id="btnApplyAppUpdate" style="display:none;"></button>
+      <button type="button" class="btn btn-sm" id="btnPostponeAppUpdate" style="display:none;"></button>
+    </div>
+  </div>
+
+  <!-- Update Choice Modal: nothing downloads without the user's approval -->
+  <div class="modal-backdrop" id="updatePromptModal" role="dialog" aria-modal="true" aria-labelledby="updatePromptTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 class="modal-title" id="updatePromptTitle"></h3>
+      </div>
+      <div class="modal-body">
+        <p id="updatePromptBody" style="font-size:13.5px; color:var(--text-2); line-height:1.8;"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn" id="btnUpdatePostpone"></button>
+        <button type="button" class="btn btn-primary" id="btnUpdateDownload"></button>
+      </div>
     </div>
   </div>
 
@@ -2293,7 +2407,7 @@
             <span class="nav-count num" id="countSpools">—</span>
             <span class="nav-sel-badge num" id="selBadgeSpools"></span>
           </div>
-          <div class="nav-desc" id="navDescSpl">السبولات، أماكن التخزين، SR3 وفورم TSR</div>
+          <div class="nav-desc" id="navDescSpl">السبولات، المشون والموقع، SR3 وفورم TSR</div>
         </div>
       </button>
 
@@ -2305,8 +2419,8 @@
       <button type="button" class="sources-toggle" id="btnToggleSources" aria-expanded="false">
         <span class="sources-toggle-left">
           <span id="sourcesToggleLabel">تاريخ البيانات والمصادر</span>
-          <span class="source-chip"><strong class="ltr" id="sourcesSummaryDate">—</strong></span>
-          <span class="source-chip"><strong class="ltr" id="appVersionChip">v2.0.0</strong></span>
+          <span class="source-chip" style="display:none;"><strong class="ltr" id="sourcesSummaryDate">—</strong></span>
+          <span class="source-chip"><strong class="ltr" id="appVersionChip">v2.1.2</strong></span>
         </span>
         <svg class="sources-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"/>
@@ -2315,9 +2429,9 @@
       <div class="sources-body" id="sourcesBody">
         <div class="sources-list" id="sourcesChips"></div>
         <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
-          <a href="https://raw.githubusercontent.com/fares-piping/site-tools-data/main/site-tools-data.json.gz.b64" target="_blank" rel="noopener noreferrer" class="filter-pill" style="text-decoration:none;" id="linkDownloadBundle">
+          <button type="button" class="filter-pill" id="linkDownloadBundle">
             تنزيل الحزمة
-          </a>
+          </button>
           <label class="filter-pill" style="cursor:pointer;">
             <span id="labelImportInline">استيراد ملف محلي</span>
             <input type="file" id="fileImportInline" accept=".gz,.json,.b64,application/gzip,application/json,text/plain" style="display:none;" />
@@ -2343,9 +2457,9 @@
           </svg>
           <span id="retryFetchLabel">إعادة محاولة التحميل</span>
         </button>
-        <a href="https://raw.githubusercontent.com/fares-piping/site-tools-data/main/site-tools-data.json.gz.b64" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="text-decoration:none;" id="linkDownloadEmpty">
+        <button type="button" class="btn btn-secondary" id="linkDownloadEmpty">
           1. تنزيل الحزمة من GitHub
-        </a>
+        </button>
         <label class="btn btn-secondary" style="cursor:pointer;">
           <span id="labelImportEmpty">2. استيراد ملف الحزمة محليًا (.b64 / .gz)</span>
           <input type="file" id="fileImportEmpty" accept=".gz,.json,.b64,application/gzip,application/json,text/plain" style="display:none;" />
@@ -2635,13 +2749,13 @@
           noSavedShort: 'لا توجد بيانات محفوظة',
           checkingData: 'جاري فحص البيانات...',
           navDescMat: 'خامات التركيب، طلبات الصرف (MIR) والدهانات',
-          navDescSpl: 'السبولات، أماكن التخزين، SR3 وفورم TSR',
+          navDescSpl: 'السبولات، المشون والموقع، SR3 وفورم TSR',
           sourcesToggleLabel: 'تاريخ البيانات والمصادر',
-          downloadBundle: 'تنزيل الحزمة',
+          downloadBundle: 'تنزيل الحزمة الحالية',
           importLocal: 'استيراد ملف محلي',
           noDataTitle: 'لا توجد نسخة بيانات محفوظة على الجهاز',
           retryFetch: 'إعادة محاولة التحميل',
-          downloadEmpty: '1. تنزيل الحزمة من GitHub',
+          downloadEmpty: '1. تنزيل الحزمة الحالية (وصف + أجزاء)',
           importEmpty: '2. استيراد ملف الحزمة محليًا (.b64 / .gz)',
           searchTypeLabel: 'نوع البحث:',
           modeTestpack: 'رقم دايرة (Test Pack)',
@@ -2666,7 +2780,7 @@
           reqStart: 'Request',
           reqStop: 'إنهاء وضع Request',
           selAllMat: 'اختيار الكل الظاهر',
-          selAllSpl: 'اختيار كل سبولات التخزين',
+          selAllSpl: 'اختيار كل سبولات المشون',
           deselectAll: 'إلغاء التحديد',
           selectedPrefix: 'محدد:',
           exportMat: 'طلب صرف (Excel)',
@@ -2694,7 +2808,7 @@
           statPartialSub: (n) => 'منها ' + n + ' صرف جزئي',
           statTotalSpools: 'إجمالي السبولات',
           statOnSite: 'في الموقع',
-          statLaydown: 'في التخزين (Laydown)',
+          statLaydown: 'في المشون (Laydown)',
           statErected: 'المركّبة (Erected)',
           statPaintable: 'القابل للدهان',
           statPaintQty: 'إجمالي كمية الدهان',
@@ -2704,7 +2818,7 @@
           pillUnissued: 'غير مصروف / متبقي',
           pillNotIssued: 'غير مصروف',
           pillSite: 'في الموقع',
-          pillLaydown: 'في التخزين',
+          pillLaydown: 'في المشون',
           pillErected: 'مركّب',
           pillPaintable: 'القابل للدهان',
           pillNotPaintable: 'لا يُدهن',
@@ -2750,13 +2864,30 @@
           tsrDateLabel: 'تاريخ الطلب (Request Date)',
           cancel: 'إلغاء',
           confirmTsr: 'تصدير فورم TSR (Excel)',
-          syncLoading: 'جاري تحميل التحديث...',
+          syncLoading: 'جارٍ تنزيل التحديث...',
+          syncChecking: 'جارٍ التحقق من توفر تحديث جديد...',
+          syncUpToDateToast: 'البيانات محدثة. لا يتوفر تحديث جديد.',
+          syncUpToDateBanner: (d) => d && d !== '—'
+            ? 'البيانات محدثة. تاريخ آخر تحديث: ' + d + '. يمكنكم الآن العمل دون اتصال بالإنترنت.'
+            : 'البيانات محدثة. يمكنكم الآن العمل دون اتصال بالإنترنت.',
+          updatePromptDataTitle: 'يتوفر تحديث جديد للبيانات',
+          updatePromptDataBody: (date, sizeMb) => 'يتوفر إصدار أحدث من بيانات الموقع'
+            + (date ? ' بتاريخ ' + date : '')
+            + (sizeMb ? '، وحجم التنزيل ' + sizeMb + ' ميغابايت تقريبًا' : '')
+            + '. هل ترغبون في تنزيل التحديث الآن؟ لن يتم التنزيل دون موافقتكم، وسيستمر العمل بالبيانات الحالية عند التأجيل.',
+          updatePromptAppTitle: 'يتوفر تحديث جديد للأداة',
+          updatePromptAppBody: (v, sizeMb) => 'يتوفر إصدار أحدث من الأداة (الإصدار ' + v + ')'
+            + (sizeMb ? '، وحجم التنزيل ' + sizeMb + ' ميغابايت تقريبًا' : '')
+            + '. هل ترغبون في تنزيل التحديث الآن؟ لن يتم التنزيل دون موافقتكم، وسيستمر العمل بالإصدار الحالي عند التأجيل.',
+          updatePromptDownload: 'تنزيل التحديث',
+          updatePromptPostpone: 'التأجيل',
+          updateDeferredToast: 'تم تأجيل التحديث. سيستمر العمل بالإصدار الحالي، ولن يُطلب هذا التحديث مرة أخرى.',
           syncRetry: 'جاري إعادة محاولة التحميل (محاولة أخيرة)...',
           syncIndexing: 'جاري فك الضغط وفهرسة البيانات...',
-          syncDoneToast: 'تم تحميل التحديث الجديد',
+          syncDoneToast: 'اكتمل تنزيل التحديث الجديد.',
           syncDoneBanner: (d) => d && d !== '—'
-            ? 'تم تحميل التحديث الجديد — آخر تحديث: ' + d + ' (يمكنك الآن العمل دون إنترنت)'
-            : 'تم تحميل التحديث الجديد وحفظه على الجهاز (يمكنك الآن العمل دون إنترنت)',
+            ? 'اكتمل تنزيل التحديث الجديد وحفظه على الجهاز. تاريخ آخر تحديث: ' + d + '. يمكنكم الآن العمل دون اتصال بالإنترنت.'
+            : 'اكتمل تنزيل التحديث الجديد وحفظه على الجهاز. يمكنكم الآن العمل دون اتصال بالإنترنت.',
           syncOfflineWarn: (r) => 'تعمل الآن بالنسخة المحفوظة على جهازك — سبب تعذر التحديث: ' + r,
           noInternetFirst: 'لا يوجد اتصال بالإنترنت ولا توجد نسخة محفوظة على الجهاز. يرجى الاتصال بالإنترنت مرة واحدة لتحميل البيانات.',
           fetchFailFirst: (r) => 'تعذر تحميل الحزمة من الرابط (' + r + '). يمكنك إعادة المحاولة أو تنزيل الحزمة واستيرادها محليًا.',
@@ -2784,19 +2915,16 @@
           summaryReq: 'قابل للطلب:',
           notRecorded: 'غير مسجل',
           unknownVal: 'غير معروف',
-          noErectDate: 'لا يوجد تاريخ مسجل',
+          noErectDate: 'مش مركبة',
           erectedOk: 'مركّب',
-          secInventory: 'المخزون',
           secSpoolDetails: 'بيانات السبولة التفصيلية',
           secWelds: 'جدول اللحامات',
-          noInvRows: 'غير موجودة في ملف المخزون',
-          noDumpRows: 'غير موجودة في السبول دمب',
           noWeldsRows: 'لا توجد لحامات مسجلة لهذه السبولة',
           allWeldsCancelled: 'جميع صفوف اللحامات لهذه السبولة ملغية',
           weldsCancelledExcluded: (n) => 'تم استبعاد ' + n + ' صف لحام ملغي من الحساب',
           weldsTotalLbl: 'إجمالي اللحامات',
-          weldsFieldLbl: 'لحامات الميدان',
-          weldsDoneLbl: 'المنجز (ميدان)',
+          weldsFieldLbl: 'لحامات الموقع',
+          weldsDoneLbl: 'المنجز (موقع)',
           wColNo: 'رقم اللحام',
           wColCat: 'الفئة',
           wColType: 'النوع',
@@ -2805,31 +2933,21 @@
           wDone: 'منجز',
           wPending: 'غير منجز',
           wReplaced: 'استُبدل',
-          fwPillNone: 'لحامات ميدان: لا يوجد',
-          fwPillPrefix: 'لحامات الميدان:',
-          invLoc: 'المكان',
-          invRec1: 'الوصل 1',
-          invRec2: 'الوصل 2',
-          invRec3: 'الوصل 3',
-          invBunker: 'تاريخ البانكر',
-          invSize: 'الحجم',
-          invNotes: 'ملاحظات',
+          fwPillNone: 'لحامات الموقع: لا يوجد',
+          fwPillPrefix: 'لحامات الموقع:',
           sdMat: 'الماتيريال',
           sdPaint: 'نظام الدهان',
           sdDia: 'القطر (بوصة)',
           sdErect: 'تاريخ التركيب',
           sdToSite: 'تاريخ الوصول للموقع',
-          sdRev: 'حالة الريف',
-          sdHold: 'الحجز (Hold)',
           sdIsoRev: 'ريف الأيزو',
-          sdLength: 'الطول (م)',
+          sdLength: 'الطول',
           sdBarcodes: 'الباركودات',
           fluidUnknown: 'غير موجود في جدول الألوان',
           paintSilver: 'فضي',
           paintDark: 'غامق',
-          alertMultiInv: (n) => 'يوجد أكثر من صف مخزون لنفس السبولة (' + n + ' صفوف)',
-          alertCancelledRev: 'السبولة ملغية في حالة الريف (Revision Status)',
-          alertWeldNoErect: 'لا يوجد تاريخ تركيب مسجل رغم وجود لحام ميدان منجز',
+          alertCancelledRev: 'السبولة ملغية',
+          alertWeldNoErect: 'مش مركبة رغم وجود لحام موقع منجز',
           alertErectNotSite: 'السبولة مسجلة كمركّبة بينما مكانها المسجل ليس في الموقع',
           circLines: 'خطوط',
           circSpools: 'سبولات',
@@ -2841,11 +2959,29 @@
           circTotalLen: 'إجمالي الطول',
           circArea: 'المنطقة',
           circMaxDia: 'أكبر قطر',
+          lblSr3No: 'رقم SR3',
+          lblSr3Date: 'تاريخ SR3',
+          lblCancelled: 'ملغية',
+          lblWorkshop: 'رجوع للورشة',
+          lblDataWarn: 'تنبيه بيانات',
+          matZeroRemNoMir: 'المتبقي صفر بلا MIR',
+          matIssuedOverQty: 'المصروف أكبر من الكمية',
+          matZeroQty: 'الكمية صفر',
+          tpNotInSheet: 'غير موجودة في TP Technip',
+          tpNoSpools: 'لا سبولات مسجلة على هذه الدايرة في بيانات السبولات',
+          srcDataDate: 'تاريخ البيانات',
+          srcAppVersion: 'نسخة الأداة',
+          srcMaterial: 'بنود الخامات',
+          srcSpools: 'السبولات',
+          srcWelds: 'اللحامات',
+          srcCircuits: 'دوائر TP',
+          srcLastSync: 'ملحوظة آخر مزامنة',
+          toastBundleDl: 'تم تنزيل الحزمة الحالية بعد التحقق منها',
           syncPartProgress: (i, n) => 'جاري تحميل الجزء ' + i + ' من ' + n + '...',
-          appUpdateChecking: (v) => 'جاري تحميل تحديث جديد للأداة (v' + v + ')...',
-          appUpdateReady: (v) => 'يتوفر تحديث جديد جاهز للأداة (v' + v + ') مع الحفاظ على بياناتك وتحديداتك.',
-          appUpdateBtn: 'تحديث الأداة الآن',
-          appUpdateFail: (r) => 'تعذر تحديث الأداة (' + r + ') — تعمل الآن بالنسخة الحالية.'
+          appUpdateChecking: (v) => 'جارٍ تنزيل تحديث الأداة (الإصدار ' + v + ')...',
+          appUpdateReady: (v) => 'اكتمل تنزيل تحديث الأداة (الإصدار ' + v + ')، وهو جاهز للتطبيق مع الحفاظ على البيانات والتحديدات الحالية.',
+          appUpdateBtn: 'تطبيق التحديث',
+          appUpdateFail: (r) => 'تعذر تنزيل تحديث الأداة (' + r + '). سيستمر العمل بالإصدار الحالي.'
         },
         en: {
           brandArTitle: '— Mawqif',
@@ -2857,11 +2993,11 @@
           navDescMat: 'Erection materials, MIR requests & painting',
           navDescSpl: 'Spools, laydown, SR3 & TSR form',
           sourcesToggleLabel: 'Data Date & Sources',
-          downloadBundle: 'Download Bundle',
+          downloadBundle: 'Download Current Bundle',
           importLocal: 'Import Local File',
           noDataTitle: 'No Data Bundle Cached on Device',
           retryFetch: 'Retry Download',
-          downloadEmpty: '1. Download Bundle from GitHub',
+          downloadEmpty: '1. Download Current Bundle (manifest + parts)',
           importEmpty: '2. Import Local Bundle (.b64 / .gz)',
           searchTypeLabel: 'Search by:',
           modeTestpack: 'Test Pack',
@@ -2971,6 +3107,23 @@
           cancel: 'Cancel',
           confirmTsr: 'Export TSR (Excel)',
           syncLoading: 'Downloading update...',
+          syncChecking: 'Checking for a new update...',
+          syncUpToDateToast: 'Data is up to date. No new update is available.',
+          syncUpToDateBanner: (d) => d && d !== '—'
+            ? 'Data is up to date. Last update: ' + d + '. You can now work offline.'
+            : 'Data is up to date. You can now work offline.',
+          updatePromptDataTitle: 'A new data update is available',
+          updatePromptDataBody: (date, sizeMb) => 'A newer version of the site data is available'
+            + (date ? ' dated ' + date : '')
+            + (sizeMb ? ', approximately ' + sizeMb + ' MB to download' : '')
+            + '. Would you like to download the update now? Nothing will be downloaded without your approval, and the current data will remain in use if you postpone.',
+          updatePromptAppTitle: 'A new app update is available',
+          updatePromptAppBody: (v, sizeMb) => 'A newer version of the app is available (version ' + v + ')'
+            + (sizeMb ? ', approximately ' + sizeMb + ' MB to download' : '')
+            + '. Would you like to download the update now? Nothing will be downloaded without your approval, and the current version will remain in use if you postpone.',
+          updatePromptDownload: 'Download update',
+          updatePromptPostpone: 'Postpone',
+          updateDeferredToast: 'Update postponed. The current version will remain in use, and this update will not be requested again.',
           syncRetry: 'Retrying download (final attempt)...',
           syncIndexing: 'Decompressing & indexing data...',
           syncDoneToast: 'New update downloaded',
@@ -3004,13 +3157,10 @@
           summaryReq: 'Requestable:',
           notRecorded: 'Not recorded',
           unknownVal: 'Unknown',
-          noErectDate: 'No date recorded',
+          noErectDate: 'Not erected',
           erectedOk: 'Erected',
-          secInventory: 'Inventory',
           secSpoolDetails: 'Spool Details',
           secWelds: 'Welds Table',
-          noInvRows: 'Not found in inventory file',
-          noDumpRows: 'Not found in spool dump',
           noWeldsRows: 'No welds recorded for this spool',
           allWeldsCancelled: 'All weld rows for this spool are cancelled',
           weldsCancelledExcluded: (n) => n + ' cancelled weld row(s) excluded from totals',
@@ -3025,30 +3175,20 @@
           wDone: 'Done',
           wPending: 'Pending',
           wReplaced: 'Replaced',
-          fwPillNone: 'Field Welds: None',
+          fwPillNone: 'Site Welds: None',
           fwPillPrefix: 'Field Welds:',
-          invLoc: 'Location',
-          invRec1: 'Receipt 1',
-          invRec2: 'Receipt 2',
-          invRec3: 'Receipt 3',
-          invBunker: 'Bunker Date',
-          invSize: 'Size',
-          invNotes: 'Notes',
           sdMat: 'Material',
           sdPaint: 'Paint System',
           sdDia: 'Dia (in)',
           sdErect: 'Erection Date',
           sdToSite: 'To Site Date',
-          sdRev: 'Revision Status',
-          sdHold: 'Hold Status',
           sdIsoRev: 'ISO Rev',
-          sdLength: 'Length (m)',
+          sdLength: 'Length',
           sdBarcodes: 'Barcodes',
           fluidUnknown: 'Not in color table',
           paintSilver: 'Silver',
           paintDark: 'Dark',
-          alertMultiInv: (n) => 'Multiple inventory rows for this spool (' + n + ' rows)',
-          alertCancelledRev: 'Spool is cancelled in Revision Status',
+          alertCancelledRev: 'Spool is cancelled',
           alertWeldNoErect: 'No erection date recorded despite completed field weld(s)',
           alertErectNotSite: 'Spool is marked erected while recorded location is not On Site',
           circLines: 'Lines',
@@ -3061,21 +3201,38 @@
           circTotalLen: 'Total Length',
           circArea: 'Area',
           circMaxDia: 'Max Dia',
+          lblSr3No: 'SR3 No.',
+          lblSr3Date: 'SR3 Date',
+          lblCancelled: 'Cancelled',
+          lblWorkshop: 'Back to workshop',
+          lblDataWarn: 'Data warning',
+          matZeroRemNoMir: 'Remaining is zero with no MIR',
+          matIssuedOverQty: 'Issued exceeds quantity',
+          matZeroQty: 'Quantity is zero',
+          tpNotInSheet: 'Not in TP Technip',
+          tpNoSpools: 'No spools recorded on this TP in spool data',
+          srcDataDate: 'Data date',
+          srcAppVersion: 'App version',
+          srcMaterial: 'Material items',
+          srcSpools: 'Spools',
+          srcWelds: 'Welds',
+          srcCircuits: 'TP circuits',
+          srcLastSync: 'Last sync note',
+          toastBundleDl: 'Current bundle downloaded and verified',
           syncPartProgress: (i, n) => 'Downloading part ' + i + ' of ' + n + '...',
-          appUpdateChecking: (v) => 'Downloading new app update (v' + v + ')...',
-          appUpdateReady: (v) => 'New app version (v' + v + ') is ready. Your data and selections will be preserved.',
-          appUpdateBtn: 'Update App Now',
-          appUpdateFail: (r) => 'App update failed (' + r + ') — running current version.'
+          appUpdateChecking: (v) => 'Downloading app update (version ' + v + ')...',
+          appUpdateReady: (v) => 'The app update (version ' + v + ') has been downloaded and is ready to apply. Your data and selections will be preserved.',
+          appUpdateBtn: 'Apply update',
+          appUpdateFail: (r) => 'The app update could not be downloaded (' + r + '). The current version will remain in use.'
         }
       };
 
       /* =====================================================================
          2. CONSTANTS, PERSISTED PREFERENCES & STATE
          ===================================================================== */
-      const APP_VERSION = '2.0.0';
+      const APP_VERSION = '2.1.2';
       const REPO_BASE = 'https://raw.githubusercontent.com/fares-piping/site-tools-data/main/';
       const MANIFEST_URL = REPO_BASE + 'site-tools-data-manifest.json';
-      const BUNDLE_URL = REPO_BASE + 'site-tools-data.json.gz.b64';
       const VERSION_URL = REPO_BASE + 'status-version.json';
       const DB_NAME = 'StatusMawqifDB';
       const DB_VERSION = 2;
@@ -3118,7 +3275,12 @@
         renderedLimit: PAGE_SIZE,
         isSyncing: false,
         autoSyncDone: false,
-        lastSyncError: null
+        lastSyncError: null,
+        pendingRestore: null,
+        lazyGroups: new Map(),
+        lazySeq: 0,
+        weldCache: new Map(),
+        lastUseCards: null
       };
 
       const t = (key) => I18N[state.lang][key];
@@ -3214,6 +3376,12 @@
         appUpdateBar: $('appUpdateBar'),
         appUpdateText: $('appUpdateText'),
         btnApplyAppUpdate: $('btnApplyAppUpdate'),
+        btnPostponeAppUpdate: $('btnPostponeAppUpdate'),
+        updatePromptModal: $('updatePromptModal'),
+        updatePromptTitle: $('updatePromptTitle'),
+        updatePromptBody: $('updatePromptBody'),
+        btnUpdateDownload: $('btnUpdateDownload'),
+        btnUpdatePostpone: $('btnUpdatePostpone'),
         btnPaintableOnly: $('btnPaintableOnly'),
         paintableOnlyLabel: $('paintableOnlyLabel'),
         btnRequestMode: $('btnRequestMode'),
@@ -3303,6 +3471,7 @@
         if (state.pendingAppUpdate) {
           dom.appUpdateText.textContent = t('appUpdateReady')(state.pendingAppUpdate.version);
           dom.btnApplyAppUpdate.textContent = t('appUpdateBtn');
+          dom.btnPostponeAppUpdate.textContent = t('updatePromptPostpone');
         }
         dom.noMatchTitle.textContent = t('noMatchTitle');
         dom.noMatchDesc.textContent = t('noMatchDesc');
@@ -3426,15 +3595,53 @@
         return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, '0')).join('');
       }
 
+      // Deferred updates: postponing a specific bundle hash / app version
+      // is remembered locally, so reopening the app neither re-asks nor
+      // downloads it. A newer update (different hash/version) asks again.
+      const DEFERRED_BUNDLE_KEY = 'status_deferred_bundle';
+      const DEFERRED_APP_KEY = 'status_deferred_app_version';
+
+      const updatePromptQueue = [];
+      let updatePromptOpen = false;
+      function askUpdateChoice(title, body) {
+        return new Promise((resolve) => {
+          updatePromptQueue.push({ title, body, resolve });
+          showNextUpdatePrompt();
+        });
+      }
+      function showNextUpdatePrompt() {
+        if (updatePromptOpen) return;
+        const item = updatePromptQueue.shift();
+        if (!item) return;
+        updatePromptOpen = true;
+        dom.updatePromptTitle.textContent = item.title;
+        dom.updatePromptBody.textContent = item.body;
+        dom.btnUpdateDownload.textContent = t('updatePromptDownload');
+        dom.btnUpdatePostpone.textContent = t('updatePromptPostpone');
+        dom.updatePromptModal.classList.add('open');
+        const finish = (accepted) => {
+          dom.updatePromptModal.classList.remove('open');
+          updatePromptOpen = false;
+          item.resolve(accepted);
+          showNextUpdatePrompt();
+        };
+        dom.btnUpdateDownload.onclick = () => finish(true);
+        dom.btnUpdatePostpone.onclick = () => finish(false);
+        dom.updatePromptModal.onclick = (e) => { if (e.target === dom.updatePromptModal) finish(false); };
+      }
+
       async function checkForAppUpdate() {
         if (!navigator.onLine) return;
         try {
           const cachedUpd = await loadAppUpdateFromDB();
-          if (cachedUpd && cachedUpd.html && compareSemver(cachedUpd.version, APP_VERSION) > 0) {
+          if (cachedUpd && cachedUpd.html && compareSemver(cachedUpd.version, APP_VERSION) > 0
+              && readPref(DEFERRED_APP_KEY, '') !== String(cachedUpd.version)) {
             state.pendingAppUpdate = cachedUpd;
             dom.appUpdateText.textContent = t('appUpdateReady')(cachedUpd.version);
             dom.btnApplyAppUpdate.textContent = t('appUpdateBtn');
             dom.btnApplyAppUpdate.style.display = 'inline-flex';
+            dom.btnPostponeAppUpdate.textContent = t('updatePromptPostpone');
+            dom.btnPostponeAppUpdate.style.display = 'inline-flex';
             dom.appUpdateBar.classList.add('visible');
           }
 
@@ -3444,9 +3651,25 @@
           if (!meta || !meta.version) return;
           if (compareSemver(meta.version, APP_VERSION) <= 0) return;
           if (state.pendingAppUpdate && compareSemver(state.pendingAppUpdate.version, meta.version) >= 0) return;
+          // Postponed version: never re-ask and never download it. Only a
+          // newer version than the postponed one is offered again.
+          if (readPref(DEFERRED_APP_KEY, '') === String(meta.version)) return;
+
+          const appSizeMb = Number(meta.size) > 0 ? (Number(meta.size) / (1024 * 1024)).toFixed(2) : '';
+          const acceptedApp = await askUpdateChoice(
+            t('updatePromptAppTitle'),
+            t('updatePromptAppBody')(String(meta.version), appSizeMb)
+          );
+          if (!acceptedApp) {
+            writePref(DEFERRED_APP_KEY, String(meta.version));
+            showToast(t('updateDeferredToast'), 'success');
+            return;
+          }
+          writePref(DEFERRED_APP_KEY, '');
 
           dom.appUpdateText.textContent = t('appUpdateChecking')(meta.version);
           dom.btnApplyAppUpdate.style.display = 'none';
+          dom.btnPostponeAppUpdate.style.display = 'none';
           dom.appUpdateBar.classList.add('visible');
 
           let rawBytes;
@@ -3505,38 +3728,43 @@
           dom.appUpdateText.textContent = t('appUpdateReady')(updObj.version);
           dom.btnApplyAppUpdate.textContent = t('appUpdateBtn');
           dom.btnApplyAppUpdate.style.display = 'inline-flex';
+          dom.btnPostponeAppUpdate.textContent = t('updatePromptPostpone');
+          dom.btnPostponeAppUpdate.style.display = 'inline-flex';
           dom.appUpdateBar.classList.add('visible');
         } catch (err) {
           console.warn('App update check failed:', err);
           if (dom.appUpdateBar.classList.contains('visible') && !state.pendingAppUpdate) {
             dom.appUpdateText.textContent = t('appUpdateFail')((err && err.message) || 'Error');
             dom.btnApplyAppUpdate.style.display = 'none';
+            dom.btnPostponeAppUpdate.style.display = 'none';
           }
         }
       }
 
       function persistSelectionsForReload() {
         try {
+          const idx = state.index;
           const payload = {
+            v: 3,
             activeTab: state.activeTab,
-            matSel: Array.from(state.selected.material),
-            splSel: Array.from(state.selected.spools),
-            reqQty: Array.from(state.reqQuantities.entries())
+            matSelKeys: idx ? Array.from(state.selected.material).map((i) => materialKeyOf(idx.material, i)) : [],
+            splSelKeys: idx ? Array.from(state.selected.spools).map((i) => spoolKeyOf(idx.spools, i)) : [],
+            reqQtyKeys: idx ? Array.from(state.reqQuantities.entries()).map(([i, v]) => [materialKeyOf(idx.material, i), v]) : []
           };
-          sessionStorage.setItem('status_saved_sel_v2', JSON.stringify(payload));
+          sessionStorage.setItem('status_saved_sel_v3', JSON.stringify(payload));
         } catch (_) {}
       }
 
       function restoreSelectionsAfterReload() {
         try {
-          const raw = sessionStorage.getItem('status_saved_sel_v2');
+          const raw = sessionStorage.getItem('status_saved_sel_v3');
           if (!raw) return;
-          sessionStorage.removeItem('status_saved_sel_v2');
+          sessionStorage.removeItem('status_saved_sel_v3');
           const p = JSON.parse(raw);
-          if (p && Array.isArray(p.matSel)) p.matSel.forEach((i) => state.selected.material.add(i));
-          if (p && Array.isArray(p.splSel)) p.splSel.forEach((i) => state.selected.spools.add(i));
-          if (p && Array.isArray(p.reqQty)) p.reqQty.forEach(([k, v]) => state.reqQuantities.set(k, v));
-          if (p && (p.activeTab === 'material' || p.activeTab === 'spools')) state.activeTab = p.activeTab;
+          if (p && p.v === 3) {
+            state.pendingRestore = p;
+            tryApplyPendingRestore();
+          }
         } catch (_) {}
       }
 
@@ -3643,24 +3871,97 @@
         return decodeBundleBuffer(buffer);
       }
 
-      async function fetchRemoteBundle(isBackground) {
+      async function fetchRemoteBundle(isBackground, forceDownload) {
         if (state.isSyncing) return;
         state.isSyncing = true;
         dom.btnRefresh.disabled = true;
         dom.refreshIcon.classList.add('spin');
         setStatusDot('loading');
-        showSyncStrip(t('syncLoading'), null);
+        showSyncStrip(t('syncChecking'), null);
 
         let bundleData = null;
         let lastErr = null;
 
         try {
           const bust = Date.now();
-          showSyncStrip(t('syncLoading'), 5);
+          showSyncStrip(t('syncChecking'), 5);
           const mResp = await fetch(MANIFEST_URL + '?_t=' + bust, { method: 'GET', cache: 'no-store' });
           if (!mResp.ok) throw new Error('Manifest HTTP ' + mResp.status);
           const manifest = await mResp.json();
           if (!manifest || typeof manifest !== 'object') throw new Error('Invalid manifest');
+
+          // Check first, download only if new: compare the small manifest
+          // against the saved bundle so reopening the app online does not
+          // re-download the same bundle and waste data.
+          const manifestGzHash = String(manifest.gz_sha256 || manifest.sha256 || '').trim().toLowerCase();
+          const savedMeta = (state.bundle && state.bundle.meta && typeof state.bundle.meta === 'object')
+            ? state.bundle.meta : {};
+          const savedGzHash = String(savedMeta._manifest_gz_sha256 || '').trim().toLowerCase();
+          const manifestGeneratedAt = String(manifest.generated_at || '').trim();
+          const savedGeneratedAt = String(savedMeta.generated_at || '').trim();
+          const manifestDataDate = String(manifest.data_date || '').trim();
+          const savedDataDate = String(savedMeta.data_date || '').trim();
+          const hashMatches = Boolean(manifestGzHash && savedGzHash && manifestGzHash === savedGzHash);
+          // Fallback for bundles saved before the hash was stamped (e.g. the
+          // first open after installing this version): an exact generated_at
+          // match means the same bundle. data_date alone is only used when
+          // the manifest carries no generated_at, since a same-day rebuild
+          // would share the date.
+          const generatedMatches = Boolean(manifestGeneratedAt && savedGeneratedAt
+            && manifestGeneratedAt === savedGeneratedAt);
+          const dataDateMatches = Boolean(!manifestGeneratedAt && manifestDataDate && savedDataDate
+            && manifestDataDate === savedDataDate);
+          if (state.bundle && (hashMatches || generatedMatches || dataDateMatches)) {
+            if (manifestGzHash && !hashMatches) {
+              // Stamp the hash onto the saved bundle so the next check is
+              // decided by hash alone.
+              if (!state.bundle.meta || typeof state.bundle.meta !== 'object') state.bundle.meta = {};
+              state.bundle.meta._manifest_gz_sha256 = manifestGzHash;
+              await saveBundleToDB(state.bundle);
+            }
+            state.lastSyncError = null;
+            setStatusDot('ok');
+            if (!isBackground) {
+              showBanner('success', t('syncUpToDateBanner')(getLastUpdateDisplay(state.bundle)));
+              showToast(t('syncUpToDateToast'), 'success');
+            }
+            return;
+          }
+
+          // A newer bundle exists. With saved data present, downloading is
+          // the user's choice only: ask first, remember a postponement by
+          // bundle identity, and never re-ask or download that same bundle
+          // again. The manual refresh button forces the download, and the
+          // very first download (no saved data) stays automatic so the
+          // tool can work at all. Postponing blocks nothing: the current
+          // data keeps working in full, indefinitely.
+          if (state.bundle && !forceDownload) {
+            const bundleIdentity = manifestGzHash || manifestGeneratedAt || manifestDataDate;
+            if (bundleIdentity && readPref(DEFERRED_BUNDLE_KEY, '') === bundleIdentity) {
+              state.lastSyncError = null;
+              setStatusDot('ok');
+              return;
+            }
+            hideSyncStrip();
+            const dlBytes = Number(manifest.b64_bytes) > 0 ? Number(manifest.b64_bytes)
+              : (Number(manifest.gz_bytes) > 0 ? Number(manifest.gz_bytes) : 0);
+            const sizeMb = dlBytes > 0 ? (dlBytes / (1024 * 1024)).toFixed(2) : '';
+            const dateText = manifestDataDate ? fmtDate(manifestDataDate)
+              : (manifestGeneratedAt ? fmtDate(manifestGeneratedAt) : '');
+            const accepted = await askUpdateChoice(
+              t('updatePromptDataTitle'),
+              t('updatePromptDataBody')(dateText, sizeMb)
+            );
+            if (!accepted) {
+              if (bundleIdentity) writePref(DEFERRED_BUNDLE_KEY, bundleIdentity);
+              state.lastSyncError = null;
+              setStatusDot('ok');
+              showToast(t('updateDeferredToast'), 'success');
+              return;
+            }
+            writePref(DEFERRED_BUNDLE_KEY, '');
+            showSyncStrip(t('syncLoading'), 5);
+          }
 
           const rawParts = manifest.parts || manifest.chunks || manifest.files;
           if (!Array.isArray(rawParts) || rawParts.length === 0) throw new Error('No parts in manifest');
@@ -3683,25 +3984,43 @@
             if (!pResp.ok) throw new Error('Part ' + (i + 1) + ' HTTP ' + pResp.status);
             const pText = await pResp.text();
             if (!pText) throw new Error('Part ' + (i + 1) + ' is empty');
+            if (p && typeof p === 'object') {
+              const pBytes = new TextEncoder().encode(pText);
+              if (Number(p.bytes) > 0 && pBytes.byteLength !== Number(p.bytes)) {
+                throw new Error('Part ' + (i + 1) + ' size mismatch (' + pBytes.byteLength + ' != ' + p.bytes + ')');
+              }
+              if (p.sha256) {
+                const ph = await sha256Hex(pBytes);
+                if (ph && ph.toLowerCase() !== String(p.sha256).trim().toLowerCase()) {
+                  throw new Error('Part ' + (i + 1) + ' SHA-256 verification failed');
+                }
+              }
+            }
             partTexts.push(pText);
             totalChars += pText.length;
           }
 
           const joinedText = partTexts.join('');
           const cleanB64 = joinedText.replace(/\s+/g, '');
-          const expectedSize = Number(
-            manifest.b64_length || manifest.b64_size || manifest.total_chars ||
-            manifest.total_size || manifest.total_bytes || manifest.size || 0
-          );
+          // b64_bytes counts the raw part files including line breaks;
+          // cleanB64 has whitespace stripped. Accept either form.
+          const expectedB64 = Number(manifest.b64_bytes || manifest.b64_length || manifest.b64_size || 0);
+          if (expectedB64 > 0 && joinedText.length !== expectedB64 && cleanB64.length !== expectedB64) {
+            throw new Error('Bundle b64 size mismatch (' + joinedText.length + ' / ' + cleanB64.length + ' != ' + expectedB64 + ')');
+          }
 
           showSyncStrip(t('syncIndexing'), 94);
           const decodedBytes = base64ToUint8Array(cleanB64);
 
-          if (expectedSize > 0) {
-            const matchesText = (joinedText.length === expectedSize || cleanB64.length === expectedSize);
-            const matchesBytes = (decodedBytes.byteLength === expectedSize);
-            if (!matchesText && !matchesBytes) {
-              throw new Error('Bundle size mismatch (' + cleanB64.length + ' / ' + decodedBytes.byteLength + ' != ' + expectedSize + ')');
+          const expectedGz = Number(manifest.gz_bytes || manifest.gz_size || 0);
+          if (expectedGz > 0 && decodedBytes.byteLength !== expectedGz) {
+            throw new Error('Bundle gz size mismatch (' + decodedBytes.byteLength + ' != ' + expectedGz + ')');
+          }
+          const expectedGzHash = manifest.gz_sha256 || manifest.sha256 || '';
+          if (expectedGzHash) {
+            const gh = await sha256Hex(decodedBytes);
+            if (gh && gh.toLowerCase() !== String(expectedGzHash).trim().toLowerCase()) {
+              throw new Error('Bundle SHA-256 verification failed');
             }
           }
 
@@ -3717,6 +4036,11 @@
             throw new Error('Invalid decoded bundle');
           }
 
+          if (manifestGzHash) {
+            if (!bundleData.meta || typeof bundleData.meta !== 'object') bundleData.meta = {};
+            bundleData.meta._manifest_gz_sha256 = manifestGzHash;
+          }
+
           showSyncStrip(t('syncIndexing'), 100);
           await saveBundleToDB(bundleData);
 
@@ -3724,6 +4048,7 @@
           const newUpdate = getLastUpdateDisplay(bundleData);
 
           applyBundle(bundleData);
+          writePref(DEFERRED_BUNDLE_KEY, '');
           state.lastSyncError = null;
           setStatusDot('ok');
 
@@ -3748,6 +4073,62 @@
           state.isSyncing = false;
           dom.btnRefresh.disabled = false;
           dom.refreshIcon.classList.remove('spin');
+          hideSyncStrip();
+        }
+      }
+
+      async function downloadCurrentBundle() {
+        showSyncStrip(t('syncLoading'), null);
+        try {
+          const bust = Date.now();
+          const mResp = await fetch(MANIFEST_URL + '?_t=' + bust, { method: 'GET', cache: 'no-store' });
+          if (!mResp.ok) throw new Error('Manifest HTTP ' + mResp.status);
+          const manifest = await mResp.json();
+          const rawParts = manifest && (manifest.parts || manifest.chunks || manifest.files);
+          if (!Array.isArray(rawParts) || rawParts.length === 0) throw new Error('No parts in manifest');
+          const partTexts = [];
+          for (let i = 0; i < rawParts.length; i++) {
+            const p = rawParts[i];
+            const pPath = typeof p === 'string' ? p : (p.file || p.name || p.path || p.url);
+            if (!pPath) throw new Error('Missing part filename at index ' + i);
+            showSyncStrip(t('syncPartProgress')(i + 1, rawParts.length), Math.round(((i + 0.2) / rawParts.length) * 90) + 5);
+            const pUrl = /^https?:\/\//i.test(pPath) ? pPath : (REPO_BASE + pPath);
+            const pResp = await fetch(pUrl + '?_t=' + bust, { method: 'GET', cache: 'no-store' });
+            if (!pResp.ok) throw new Error('Part ' + (i + 1) + ' HTTP ' + pResp.status);
+            const pText = await pResp.text();
+            if (p && typeof p === 'object') {
+              const pBytes = new TextEncoder().encode(pText);
+              if (Number(p.bytes) > 0 && pBytes.byteLength !== Number(p.bytes)) {
+                throw new Error('Part ' + (i + 1) + ' size mismatch');
+              }
+              if (p.sha256) {
+                const ph = await sha256Hex(pBytes);
+                if (ph && ph.toLowerCase() !== String(p.sha256).trim().toLowerCase()) {
+                  throw new Error('Part ' + (i + 1) + ' SHA-256 verification failed');
+                }
+              }
+            }
+            partTexts.push(pText);
+          }
+          const joinedText = partTexts.join('');
+          const cleanB64 = joinedText.replace(/\s+/g, '');
+          const expectedB64 = Number(manifest.b64_bytes || 0);
+          if (expectedB64 > 0 && joinedText.length !== expectedB64 && cleanB64.length !== expectedB64) throw new Error('Bundle b64 size mismatch');
+          const gzBytes = base64ToUint8Array(cleanB64);
+          const expectedGz = Number(manifest.gz_bytes || 0);
+          if (expectedGz > 0 && gzBytes.byteLength !== expectedGz) throw new Error('Bundle gz size mismatch');
+          const expectedHash = manifest.gz_sha256 || manifest.sha256 || '';
+          if (expectedHash) {
+            const gh = await sha256Hex(gzBytes);
+            if (gh && gh.toLowerCase() !== String(expectedHash).trim().toLowerCase()) {
+              throw new Error('Bundle SHA-256 verification failed');
+            }
+          }
+          downloadBlob(new Blob([gzBytes], { type: 'application/gzip' }), 'site-tools-data.json.gz');
+          showToast(t('toastBundleDl'), 'success');
+        } catch (err) {
+          showToast((err && err.message) || 'Download error', 'error');
+        } finally {
           hideSyncStrip();
         }
       }
@@ -3835,6 +4216,55 @@
         return String(iso || '').trim().toLowerCase() + '||' + String(spool || '').trim().toLowerCase();
       }
 
+      function materialKeyOf(secMeta, rowIdx) {
+        return getStr(secMeta, rowIdx, 'iso').toLowerCase() + '||' + getStr(secMeta, rowIdx, 'pos').toLowerCase();
+      }
+      function spoolKeyOf(secMeta, rowIdx) {
+        return makeSpoolKey(getStr(secMeta, rowIdx, 'iso'), getStr(secMeta, rowIdx, 'spool'));
+      }
+      function remapSelections(oldIndex, newIndex) {
+        if (!oldIndex || !newIndex) return;
+        const remapSet = (set, oldSec, keyMap, keyFn) => {
+          const next = new Set();
+          for (const idx of set) {
+            const ni = keyMap.get(keyFn(oldSec, idx));
+            if (ni !== undefined) next.add(ni);
+          }
+          return next;
+        };
+        state.selected.material = remapSet(state.selected.material, oldIndex.material, newIndex.matKeyToIdx, materialKeyOf);
+        state.selected.spools = remapSet(state.selected.spools, oldIndex.spools, newIndex.splKeyToIdx, spoolKeyOf);
+        const nextQty = new Map();
+        for (const [idx, v] of state.reqQuantities.entries()) {
+          const ni = newIndex.matKeyToIdx.get(materialKeyOf(oldIndex.material, idx));
+          if (ni !== undefined) nextQty.set(ni, v);
+        }
+        state.reqQuantities = nextQty;
+      }
+      function tryApplyPendingRestore() {
+        const p = state.pendingRestore;
+        if (!p || !state.index) return;
+        state.pendingRestore = null;
+        for (const k of p.matSelKeys || []) {
+          const ni = state.index.matKeyToIdx.get(k);
+          if (ni !== undefined) state.selected.material.add(ni);
+        }
+        for (const k of p.splSelKeys || []) {
+          const ni = state.index.splKeyToIdx.get(k);
+          if (ni !== undefined) state.selected.spools.add(ni);
+        }
+        for (const [k, v] of p.reqQtyKeys || []) {
+          const ni = state.index.matKeyToIdx.get(k);
+          if (ni !== undefined) state.reqQuantities.set(ni, v);
+        }
+        if (p.activeTab === 'material' || p.activeTab === 'spools') state.activeTab = p.activeTab;
+      }
+      function fmtDate(v) {
+        const s = String(v || '').trim();
+        const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+        return m ? (m[3] + '-' + m[2] + '-' + m[1]) : s;
+      }
+
       function getStr(secMeta, rowIdx, colName) {
         const v = getRawCell(secMeta, rowIdx, colName);
         return (v === null || v === undefined) ? '' : String(v).trim();
@@ -3876,7 +4306,9 @@
         let paintableCount = 0;
         const matIsoMap = new Map();
         const matTpMap = new Map();
+        const matKeyToIdx = new Map();
         for (let i = 0; i < mat.rows.length; i++) {
+          matKeyToIdx.set(materialKeyOf(mat, i), i);
           if (isTruthyPaintable(getRawCell(mat, i, 'paintable'))) paintableCount++;
           const isoVal = getStr(mat, i, 'iso');
           if (isoVal) {
@@ -3893,7 +4325,9 @@
         const splIsoMap = new Map();
         const splTpMap = new Map();
         const splBarcodeMap = new Map();
+        const splKeyToIdx = new Map();
         for (let i = 0; i < spl.rows.length; i++) {
+          splKeyToIdx.set(spoolKeyOf(spl, i), i);
           const isoVal = getStr(spl, i, 'iso');
           if (isoVal) {
             const low = isoVal.toLowerCase();
@@ -3901,8 +4335,12 @@
           }
           const tpVal = getStr(spl, i, 'testpack');
           if (tpVal) {
-            const low = tpVal.toLowerCase();
-            if (!splTpMap.has(low)) splTpMap.set(low, { val: tpVal, lower: low });
+            for (const part of tpVal.split(',')) {
+              const pv = part.trim();
+              if (!pv) continue;
+              const low = pv.toLowerCase();
+              if (!splTpMap.has(low)) splTpMap.set(low, { val: pv, lower: low });
+            }
           }
           const bc = getStr(spl, i, 'barcode');
           if (bc) {
@@ -3913,8 +4351,6 @@
 
         const sortSuggest = (m) => Array.from(m.values()).sort((a, b) => a.val.localeCompare(b.val, undefined, { numeric: true }));
 
-        const inv = buildSectionMeta(bundle, 'inventory');
-        const dump = buildSectionMeta(bundle, 'spool_dump_rows');
         const welds = buildSectionMeta(bundle, 'welds');
         const circuits = buildSectionMeta(bundle, 'circuits');
 
@@ -3932,31 +4368,29 @@
           return m;
         };
 
-        const invByKey = buildKeyMap(inv);
-        const dumpByKey = buildKeyMap(dump);
         const weldsByKey = buildKeyMap(welds);
 
         const circuitsByTp = new Map();
         for (let i = 0; i < circuits.rows.length; i++) {
-          const tpV = getFirstStr(circuits, i, ['testpack', 'test_pack', 'circuit', 'circuit_no', 'tp', 'TP']);
+          const tpV = getFirstStr(circuits, i, ['testpack', 'test_pack', 'tp', 'TP']);
           if (!tpV) continue;
           const k = tpV.toLowerCase();
           let arr = circuitsByTp.get(k);
           if (!arr) { arr = []; circuitsByTp.set(k, arr); }
           arr.push(i);
+          // TPs that exist in TP Technip but have no spools still get suggestions
+          if (!splTpMap.has(k)) splTpMap.set(k, { val: tpV, lower: k });
         }
 
         return {
           material: mat,
           spools: spl,
-          inventory: inv,
-          spool_dump_rows: dump,
           welds: welds,
           circuits: circuits,
-          invByKey,
-          dumpByKey,
           weldsByKey,
           circuitsByTp,
+          matKeyToIdx,
+          splKeyToIdx,
           paintableCount,
           suggest: {
             matIsos: sortSuggest(matIsoMap),
@@ -3977,16 +4411,31 @@
         const issued = getNum(mat, rowIdx, 'issued_qty');
         const rem = getNum(mat, rowIdx, 'remaining_qty');
         const hasMir = mir !== '';
+        let anomaly = '';
+        if (qty !== null && qty === 0) anomaly = 'zeroQty';
+        else if (qty !== null && issued !== null && issued > qty) anomaly = 'overQty';
+        else if (rem !== null && rem <= 0 && !hasMir) anomaly = 'zeroRemNoMir';
 
         if (hasMir && rem !== null && rem <= 0) {
-          return { code: 'issued', label: t('pillIssued'), requestable: false, lockReason: mir, reqQty: 0 };
+          return { code: 'issued', label: t('pillIssued'), requestable: false, lockReason: mir, reqQty: 0, anomaly };
+        }
+        if (anomaly === 'zeroRemNoMir' || anomaly === 'zeroQty') {
+          // Remaining zero with no MIR (or zero quantity) is a data warning,
+          // not "unissued": never requestable, never silently classified.
+          return { code: 'data_warn', label: t('lblDataWarn'), requestable: false, lockReason: '', reqQty: 0, anomaly };
         }
         if ((hasMir || (issued !== null && issued > 0)) && (rem === null || rem > 0)) {
           const rq = rem !== null ? rem : (qty !== null && issued !== null ? Math.max(0, qty - issued) : (qty || 0));
-          return { code: 'partial', label: t('pillPartial'), requestable: rq > 0, lockReason: '', reqQty: rq };
+          return { code: 'partial', label: t('pillPartial'), requestable: rq > 0, lockReason: '', reqQty: rq, anomaly };
         }
         const rq = rem !== null ? rem : (qty !== null ? qty : 0);
-        return { code: 'not_issued', label: t('pillNotIssued'), requestable: rq > 0, lockReason: '', reqQty: rq };
+        return { code: 'not_issued', label: t('pillNotIssued'), requestable: rq > 0, lockReason: '', reqQty: rq, anomaly };
+      }
+      function anomalyText(anomaly) {
+        if (anomaly === 'zeroRemNoMir') return t('matZeroRemNoMir');
+        if (anomaly === 'overQty') return t('matIssuedOverQty');
+        if (anomaly === 'zeroQty') return t('matZeroQty');
+        return '';
       }
 
       function isMeterUnit(uom) {
@@ -4012,28 +4461,49 @@
 
       function getSpoolStatus(spl, rowIdx) {
         const loc = getStr(spl, rowIdx, 'location');
+        const revStatus = getStr(spl, rowIdx, 'revision_status');
         const sr3No = getStr(spl, rowIdx, 'sr3_no');
         const sr3Date = getStr(spl, rowIdx, 'sr3_date');
         const erectedDate = getStr(spl, rowIdx, 'erected_date');
 
         const isErected = erectedDate !== '';
         const locLower = loc.toLowerCase();
-        const looksLaydown = /lay\s*down|\bld\b|l\/d|\blyd\b|yard|stor|wareh|تخزين|ساحة/i.test(locLower);
+        const isCancelled = /cancel|delet|void|ملغي|ملغى/i.test(revStatus) || /cancel/i.test(locLower);
+        const isWorkshop = /work\s*shop|workshop|return back/i.test(locLower);
+        const looksLaydown = /lay\s*down|\bld\b|l\/d|\blyd\b|yard|stor|wareh|مشون|ساحة/i.test(locLower);
         const looksSite = /\bsite\b|\bfield\b|erect|install|موقع/i.test(locLower);
 
         let place = 'unknown';
-        if (isErected) place = 'site';
+        if (isCancelled) place = 'cancelled';
+        else if (isWorkshop) place = 'workshop';
+        else if (isErected) place = 'site';
         else if (looksLaydown) place = 'laydown';
         else if (looksSite || sr3No !== '' || sr3Date !== '') place = 'site';
         else if (loc !== '') place = 'laydown';
 
         const requestable = place === 'laydown';
         let lockReason = '';
-        if (isErected) lockReason = t('lblErectedLock');
+        if (place === 'cancelled') lockReason = t('lblCancelled');
+        else if (place === 'workshop') lockReason = t('lblWorkshop');
+        else if (isErected) lockReason = t('lblErectedLock');
         else if (place === 'site') lockReason = t('lblSiteArrived');
         else if (place === 'unknown') lockReason = t('lblLocUnknown');
 
-        return { place, isErected, requestable, lockReason };
+        return { place, isErected, isCancelled, isWorkshop, requestable, lockReason };
+      }
+      function spoolTpsOf(spl, rowIdx) {
+        return getStr(spl, rowIdx, 'testpack').split(',').map((x) => x.trim()).filter(Boolean);
+      }
+      function locationLabel(loc, st) {
+        if (st && st.place === 'cancelled') return t('lblCancelled');
+        if (st && st.place === 'workshop') return t('lblWorkshop');
+        if (st && st.place === 'site') return t('pillSite');
+        if (st && st.place === 'laydown') {
+          const zone = String(loc || '').match(/zone\s*\d+/i);
+          const painted = /painted/i.test(String(loc || ''));
+          return t('pillLaydown') + (zone ? ' · ' + zone[0].replace(/zone/i, 'Zone') : '') + (painted ? ' · Painted' : '');
+        }
+        return t('lblLocUnknown');
       }
 
       function formatDia(d1, d2) {
@@ -4351,15 +4821,14 @@
       }
 
       function applyBundle(bundle) {
+        const oldIndex = state.index;
         state.bundle = bundle;
         state.index = buildBundleIndex(bundle);
-
-        state.selected.material.clear();
-        state.selected.spools.clear();
-        state.reqQuantities.clear();
-        state.excludedMaterialTypes.clear();
-        state.typePanelOpen = false;
-        state.materialPaintableOnly = false;
+        state.weldCache.clear();
+        // Data update must not wipe the user's work: remap by stable keys,
+        // keep type exclusions, paintable toggle and panel state as they are.
+        remapSelections(oldIndex, state.index);
+        tryApplyPendingRestore();
 
         dom.countMaterial.textContent = state.index.material.rows.length.toLocaleString('en-US');
         dom.countSpools.textContent = state.index.spools.rows.length.toLocaleString('en-US');
@@ -4586,11 +5055,11 @@
               if (st.requestable) reqInVisible++;
             }
           }
-          dom.typeMultiCounter.textContent = ' — ' + t('typeShownOf')(filtered.length.toLocaleString('en-US'), all.length.toLocaleString('en-US'));
+          dom.typeMultiCounter.textContent = '';
           renderMaterialTypeChips();
           dom.paintableOnlyLabel.textContent = t('paintableOnly') + ' (' + paintableInView + ')';
           state.filteredRows = filtered;
-          renderMaterialStats(totalInType, issued, notIssued + partial, partial);
+          dom.statsGrid.innerHTML = '';
           renderFilterPills([
             { id: 'all', label: t('allLabel') + ' (' + totalInType + ')' },
             { id: 'unissued_any', label: t('pillUnissued') + ' (' + (notIssued + partial) + ')' },
@@ -4598,76 +5067,42 @@
           ].concat(partial > 0 ? [{ id: 'partial', label: t('pillPartial') + ' (' + partial + ')' }] : []));
           dom.resultsSummaryBar.style.display = all.length > 0 ? 'flex' : 'none';
           dom.resultsSummaryBar.innerHTML =
-            '<span>' + escHtml(t('summaryResults')) + ' <strong>' + all.length.toLocaleString('en-US') + '</strong> · ' +
-            escHtml(t('summaryVisible')) + ' <strong>' + filtered.length.toLocaleString('en-US') + '</strong></span>' +
-            '<span>' + escHtml(t('summaryReq')) + ' <strong>' + reqInVisible.toLocaleString('en-US') + '</strong> · ' +
-            escHtml(t('summarySelected')) + ' <strong>' + state.selected.material.size.toLocaleString('en-US') + '</strong></span>';
+            '<span>' + escHtml(t('summaryVisible')) + ' <strong class="ltr num">' + filtered.length.toLocaleString('en-US') + '</strong> / <span class="ltr num">' + all.length.toLocaleString('en-US') + '</span></span>' +
+            '<span>' + escHtml(t('summaryReq')) + ' <strong class="ltr num">' + reqInVisible.toLocaleString('en-US') + '</strong> · ' +
+            escHtml(t('summarySelected')) + ' <strong class="ltr num">' + state.selected.material.size.toLocaleString('en-US') + '</strong></span>';
         } else {
           const spl = state.index.spools;
-          let onSite = 0, inLaydown = 0, erected = 0, reqInVisible = 0;
+          let onSite = 0, inLaydown = 0, erected = 0, reqInVisible = 0, cancelledCnt = 0;
           const filtered = [];
           for (let i = 0; i < all.length; i++) {
             const idx = all[i];
             const st = getSpoolStatus(spl, idx);
             if (st.place === 'site') onSite++;
             if (st.place === 'laydown') inLaydown++;
+            if (st.place === 'cancelled') cancelledCnt++;
             if (st.isErected) erected++;
-            if (filter === 'all' || (filter === 'site' && st.place === 'site') || (filter === 'laydown' && st.place === 'laydown') || (filter === 'erected' && st.isErected)) {
+            if (filter === 'all' || (filter === 'site' && st.place === 'site') || (filter === 'laydown' && st.place === 'laydown') || (filter === 'erected' && st.isErected) || (filter === 'cancelled' && st.place === 'cancelled')) {
               filtered.push(idx);
               if (st.requestable) reqInVisible++;
             }
           }
           state.filteredRows = filtered;
-          renderSpoolsStats(all.length, onSite, inLaydown, erected);
+          dom.statsGrid.innerHTML = '';
           renderFilterPills([
             { id: 'all', label: t('allLabel') + ' (' + all.length + ')' },
             { id: 'site', label: t('pillSite') + ' (' + onSite + ')' },
             { id: 'laydown', label: t('pillLaydown') + ' (' + inLaydown + ')' },
             { id: 'erected', label: t('pillErected') + ' (' + erected + ')' }
-          ]);
+          ].concat(cancelledCnt > 0 ? [{ id: 'cancelled', label: t('lblCancelled') + ' (' + cancelledCnt + ')' }] : []));
           dom.resultsSummaryBar.style.display = all.length > 0 ? 'flex' : 'none';
           dom.resultsSummaryBar.innerHTML =
-            '<span>' + escHtml(t('summaryResults')) + ' <strong>' + all.length.toLocaleString('en-US') + '</strong> · ' +
-            escHtml(t('summaryVisible')) + ' <strong>' + filtered.length.toLocaleString('en-US') + '</strong></span>' +
-            '<span>' + escHtml(t('summaryReq')) + ' <strong>' + reqInVisible.toLocaleString('en-US') + '</strong> · ' +
-            escHtml(t('summarySelected')) + ' <strong>' + state.selected.spools.size.toLocaleString('en-US') + '</strong></span>';
+            '<span>' + escHtml(t('summaryVisible')) + ' <strong class="ltr num">' + filtered.length.toLocaleString('en-US') + '</strong> / <span class="ltr num">' + all.length.toLocaleString('en-US') + '</span></span>' +
+            '<span>' + escHtml(t('summaryReq')) + ' <strong class="ltr num">' + reqInVisible.toLocaleString('en-US') + '</strong> · ' +
+            escHtml(t('summarySelected')) + ' <strong class="ltr num">' + state.selected.spools.size.toLocaleString('en-US') + '</strong></span>';
         }
 
         updateActionButtons();
         renderRows();
-      }
-
-      function renderMaterialStats(total, issued, unissuedTotal, partial) {
-        dom.statsGrid.className = 'stats-grid cols-3';
-        dom.statsGrid.innerHTML =
-          '<div class="stat-card total"><span class="stat-label">' + escHtml(t('statTotalItems')) + '</span><span class="stat-val">' + total.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card green"><span class="stat-label">' + escHtml(t('statIssuedFull')) + '</span><span class="stat-val">' + issued.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card red"><span class="stat-label">' + escHtml(t('statUnissued')) + '</span><span class="stat-val">' + unissuedTotal.toLocaleString('en-US') + '</span>' +
-            (partial > 0 ? '<span class="stat-sub">' + escHtml(t('statPartialSub')(partial.toLocaleString('en-US'))) + '</span>' : '') +
-          '</div>';
-      }
-
-      function renderSpoolsStats(total, onSite, laydown, erected) {
-        dom.statsGrid.className = 'stats-grid';
-        dom.statsGrid.innerHTML =
-          '<div class="stat-card total"><span class="stat-label">' + escHtml(t('statTotalSpools')) + '</span><span class="stat-val">' + total.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card green"><span class="stat-label">' + escHtml(t('statOnSite')) + '</span><span class="stat-val">' + onSite.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card amber"><span class="stat-label">' + escHtml(t('statLaydown')) + '</span><span class="stat-val">' + laydown.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card blue"><span class="stat-label">' + escHtml(t('statErected')) + '</span><span class="stat-val">' + erected.toLocaleString('en-US') + '</span></div>';
-      }
-
-      function formatUomTotals(uomTotals) {
-        const entries = Object.entries(uomTotals);
-        return entries.length === 0 ? '—' : entries.map(([u, sum]) => formatNum(sum) + ' ' + u).join(' | ');
-      }
-
-      function renderPaintingStats(totalAll, paintableCount, uomTotals) {
-        dom.statsGrid.className = 'stats-grid';
-        dom.statsGrid.innerHTML =
-          '<div class="stat-card total"><span class="stat-label">' + escHtml(t('statTotalItems')) + '</span><span class="stat-val">' + totalAll.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card purple"><span class="stat-label">' + escHtml(t('statPaintable')) + '</span><span class="stat-val">' + paintableCount.toLocaleString('en-US') + '</span></div>' +
-          '<div class="stat-card blue"><span class="stat-label">' + escHtml(t('statPaintQty')) + '</span><span class="stat-val ltr" style="font-size:16px;">' + escHtml(formatUomTotals(uomTotals)) + '</span></div>' +
-          '<div class="stat-card green"><span class="stat-label">' + escHtml(t('statManualSel')) + '</span><span class="stat-val" id="paintSelStat">' + state.selected.painting.size.toLocaleString('en-US') + '</span></div>';
       }
 
       function renderFilterPills(items) {
@@ -4693,7 +5128,7 @@
         }
         dom.btnDeselectVisible.style.display = (reqOn && visibleSelCount > 0 && visibleSelCount < selCount) ? 'inline-flex' : 'none';
         dom.btnDeselectAll.style.display = (reqOn && selCount > 0) ? 'inline-flex' : 'none';
-        dom.selectionBadge.style.display = reqOn ? 'inline-flex' : 'none';
+        dom.selectionBadge.style.display = 'none';
         dom.selectedCount.textContent = selCount.toLocaleString('en-US');
 
         if (tab === 'material') {
@@ -4763,7 +5198,34 @@
 
       function renderRows() {
         const rows = state.filteredRows;
+        const tab = state.activeTab;
         if (rows.length === 0) {
+          // A TP that exists in TP Technip but has no spools still shows its card.
+          if (tab === 'spools' && state.searchMode.spools === 'testpack' && state.index) {
+            const tokens = parseQueryTokens(state.queries.spools)
+              .concat(state.addedTestpacks.spools || []);
+            const seen = new Set();
+            const tps = [];
+            for (const key of state.index.circuitsByTp.keys()) {
+              for (const tok of tokens) {
+                if (matchesExactSegment(key, String(tok).toLowerCase(), 'testpack') && !seen.has(key)) {
+                  seen.add(key);
+                  const ri = state.index.circuitsByTp.get(key)[0];
+                  tps.push(getStr(state.index.circuits, ri, 'testpack'));
+                }
+              }
+            }
+            if (tps.length) {
+              dom.noMatchBox.style.display = 'none';
+              dom.resultsCard.style.display = 'block';
+              dom.tableBody.closest('.table-wrap').style.display = 'none';
+              dom.cardsList.style.display = 'none';
+              dom.spoolsAccordionWrap.style.display = 'block';
+              dom.loadMoreBar.style.display = 'none';
+              renderTpOnlyAccordion(tps);
+              return;
+            }
+          }
           dom.noMatchBox.style.display = 'block';
           dom.resultsCard.style.display = 'none';
           return;
@@ -4771,7 +5233,6 @@
         dom.noMatchBox.style.display = 'none';
         dom.resultsCard.style.display = 'block';
 
-        const tab = state.activeTab;
         if (tab === 'material') {
           dom.spoolsAccordionWrap.style.display = 'none';
           dom.spoolsAccordionWrap.innerHTML = '';
@@ -4833,6 +5294,9 @@
             '<th class="col-c">' + escHtml(t('thStatus')) + '</th>' +
           '</tr>';
 
+        const useCards = typeof window !== 'undefined' && window.matchMedia
+          ? window.matchMedia('(max-width: 860px)').matches : false;
+        state.lastUseCards = useCards;
         const trHtml = [];
         const cardHtml = [];
 
@@ -4862,7 +5326,9 @@
             ? 'row-selected'
             : (st.code === 'issued' ? 'row-issued' : (st.code === 'partial' ? 'row-partial' : 'row-not-issued')) +
               (reqOn && !canSelectRow ? ' row-disabled-req' : '');
-          const badgeCls = st.code === 'issued' ? 'badge-green' : (st.code === 'partial' ? 'badge-amber' : 'badge-red');
+          const badgeCls = st.code === 'issued' ? 'badge-green' : (st.code === 'partial' ? 'badge-amber' : (st.code === 'data_warn' ? 'badge-slate' : 'badge-red'));
+          const anomalyHtml = st.anomaly ? '<div class="data-warn">⚠ ' + escHtml(anomalyText(st.anomaly)) + '</div>' : '';
+          const paintHtml = isPaint ? '<div class="cell-sub" style="margin-top:3px;">' + renderPaintWithSwatch(paintSys, iso) + '</div>' : '';
 
           const chkHtml = reqOn
             ? '<div class="chk-wrap"><input type="checkbox" class="row-chk" data-idx="' + idx + '"' + (isSel ? ' checked' : '') + (!canSelectRow ? ' disabled' : '') + ' /></div>' +
@@ -4873,7 +5339,7 @@
             ? (isSel && st.requestable ? buildStepperHtml(idx, chosenQty, st.reqQty, uom) : '<span class="cell-sub">' + (st.requestable ? escHtml(t('lblSelectToReq')) : escHtml(t('lblIssuedLock'))) + '</span>')
             : '';
 
-          trHtml.push(
+          if (!useCards) trHtml.push(
             '<tr class="' + rowCls + '">' +
               (reqOn ? '<td class="col-c">' + chkHtml + '</td>' : '') +
               '<td class="col-r"><div class="cell-main mono ltr">' + escHtml(disp(iso || line)) + '</div><div class="cell-sub mono ltr">' + escHtml(tp ? 'TP: ' + tp : '—') + '</div></td>' +
@@ -4884,18 +5350,18 @@
               '<td class="col-c num"><div>' + escHtml(t('lblIssued')) + ' <strong>' + escHtml(formatNum(issued)) + '</strong></div><div class="cell-sub">' + escHtml(t('lblRem')) + ' <strong style="color:' + (rem > 0 ? 'var(--red)' : 'var(--green)') + ';">' + escHtml(formatNum(rem)) + '</strong></div></td>' +
               (reqOn ? '<td class="col-c">' + reqQtyCellHtml + '</td>' : '') +
               '<td class="col-c mono ltr">' + escHtml(disp(mir)) + '</td>' +
-              '<td class="col-c"><span class="badge ' + badgeCls + '">' + escHtml(st.label) + '</span>' + (isPaint ? '<div class="cell-sub" style="color:#7c3aed; font-weight:700;">' + escHtml(paintSys || t('pillPaintable')) + '</div>' : '') + '</td>' +
+              '<td class="col-c"><span class="badge ' + badgeCls + '">' + escHtml(st.label) + '</span>' + paintHtml + anomalyHtml + '</td>' +
             '</tr>'
           );
 
-          cardHtml.push(
+          if (useCards) cardHtml.push(
             '<div class="item-card ' + rowCls + '">' +
               '<div class="card-top">' +
                 '<div class="card-title-group">' +
                   (reqOn ? '<div style="padding-top:2px;">' + chkHtml + '</div>' : '') +
                   '<div><div class="cell-main">' + escHtml(disp(descShort)) + '</div><div class="cell-sub mono ltr">' + escHtml(disp(iso || line)) + '</div></div>' +
                 '</div>' +
-                '<span class="badge ' + badgeCls + '">' + escHtml(st.label) + '</span>' +
+                '<span><span class="badge ' + badgeCls + '">' + escHtml(st.label) + '</span>' + anomalyHtml + '</span>' +
               '</div>' +
               '<div class="card-grid">' +
                 '<div class="kv full"><span class="kv-k">' + escHtml(t('thDesc')) + '</span><span class="kv-v">' + escHtml(disp(desc)) + '</span></div>' +
@@ -4903,7 +5369,8 @@
                 '<div class="kv"><span class="kv-k">' + escHtml(t('thQty')) + '</span><span class="kv-v num">' + escHtml(formatNum(qty)) + ' ' + escHtml(uom) + '</span></div>' +
                 '<div class="kv"><span class="kv-k">' + escHtml(t('thIssuedRem')) + '</span><span class="kv-v num">' + escHtml(formatNum(issued)) + ' / ' + escHtml(formatNum(rem)) + '</span></div>' +
                 '<div class="kv"><span class="kv-k">' + escHtml(t('thMir')) + '</span><span class="kv-v mono ltr">' + escHtml(disp(mir)) + '</span></div>' +
-                (tp ? '<div class="kv"><span class="kv-k">Test Pack</span><span class="kv-v mono ltr">' + escHtml(tp) + '</span></div>' : '') +
+                (tp ? '<div class="kv"><span class="kv-k">TP</span><span class="kv-v mono ltr">' + escHtml(tp) + '</span></div>' : '') +
+                (isPaint ? '<div class="kv"><span class="kv-k">' + escHtml(t('sdPaint')) + '</span><span class="kv-v">' + renderPaintWithSwatch(paintSys, iso) + '</span></div>' : '') +
                 (ident ? '<div class="kv"><span class="kv-k">Ident</span><span class="kv-v mono ltr">' + escHtml(ident) + '</span></div>' : '') +
                 (reqOn && isSel && st.requestable ? '<div class="kv full" style="padding-top:6px;"><span class="kv-k" style="margin-bottom:4px;">' + escHtml(t('thReqQty')) + '</span>' + buildStepperHtml(idx, chosenQty, st.reqQty, uom) + '</div>' : '') +
               '</div>' +
@@ -4968,26 +5435,27 @@
         const ps = String(paintSys || '').trim();
         if (!ps) return '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>';
         const psUp = ps.toUpperCase();
-        const isSys1 = /^0*1$/.test(psUp) || /(?:^|[^0-9])(SYS|PS|P|SYSTEM)?[\s\-_]*0*1(?:[^0-9]|$)/.test(psUp);
-        const isSys2 = /^0*2$/.test(psUp) || /(?:^|[^0-9])(SYS|PS|P|SYSTEM)?[\s\-_]*0*2(?:[^0-9]|$)/.test(psUp);
-        const isSys4 = /^0*4$/.test(psUp) || /(?:^|[^0-9])(SYS|PS|P|SYSTEM)?[\s\-_]*0*4(?:[^0-9]|$)/.test(psUp);
-
-        if (isSys1) {
+        if (psUp === 'A1' || psUp === '1') {
           const fc = extractFluidCodeFromIso(iso);
           const spec = fc ? FLUID_COLORS[fc] : null;
           if (spec) {
             const cName = state.lang === 'ar' ? spec.ar : spec.en;
-            return '<span class="paint-swatch" style="background:' + spec.bg + ';"></span><strong>' + escHtml(ps) + '</strong> (' + escHtml(fc) + ' — ' + escHtml(cName) + ')';
+            return '<span class="paint-swatch" style="background:' + spec.bg + ';"></span><strong class="ltr">' + escHtml(ps) + '</strong> (<span class="ltr">' + escHtml(fc) + '</span> — ' + escHtml(cName) + ')';
           }
           if (fc) {
-            return '<strong>' + escHtml(ps) + '</strong> (' + escHtml(fc) + ' <span style="color:var(--text-2);">— ' + escHtml(t('fluidUnknown')) + '</span>)';
+            return '<strong class="ltr">' + escHtml(ps) + '</strong> (<span class="ltr">' + escHtml(fc) + '</span> <span style="color:var(--text-2);">— ' + escHtml(t('fluidUnknown')) + '</span>)';
           }
-        } else if (isSys2) {
-          return '<span class="paint-swatch" style="background:#c0c0c0;"></span><strong>' + escHtml(ps) + '</strong> (' + escHtml(t('paintSilver')) + ')';
-        } else if (isSys4) {
-          return '<span class="paint-swatch" style="background:#2b2b2b;"></span><strong>' + escHtml(ps) + '</strong> (' + escHtml(t('paintDark')) + ')';
+          return '<strong class="ltr">' + escHtml(ps) + '</strong>';
         }
-        return '<strong>' + escHtml(ps) + '</strong>';
+        if (psUp === 'A2' || psUp === '2') {
+          return '<span class="paint-swatch" style="background:#c0c0c0;"></span><strong class="ltr">' + escHtml(ps) + '</strong> (' + escHtml(t('paintSilver')) + ')';
+        }
+        if (psUp === 'A4' || psUp === '4') {
+          return '<span class="paint-swatch" style="background:#2b2b2b;"></span><strong class="ltr">' + escHtml(ps) + '</strong> (' + escHtml(t('paintDark')) + ')';
+        }
+        // B1/B2/B3/Z1/NO PAINT/NOT FOUND/...: shown as-is, no invented colour.
+        const warn = (psUp === 'NOT FOUND') ? ' warn' : '';
+        return '<span class="paint-chip' + warn + '">' + escHtml(ps) + '</span>';
       }
 
       function isLocOnSiteText(loc) {
@@ -5079,707 +5547,425 @@
         return { hasRows: true, allCancelled: false, cancelledCount, total, fieldTotal, fieldDone, items };
       }
 
+      function pillHtml(pill) {
+        return '<span class="spill ' + pill.cls + '">' + escHtml(pill.text) +
+          (pill.num ? ' <span class="ltr num">' + escHtml(pill.num) + '</span>' : '') + '</span>';
+      }
       function computeSpoolBadgesAndDetails(splIdx) {
         const spl = state.index.spools;
         const iso = getStr(spl, splIdx, 'iso');
         const spool = getStr(spl, splIdx, 'spool');
-        const key = makeSpoolKey(iso, spool);
+        const st = getSpoolStatus(spl, splIdx);
+        const loc = getStr(spl, splIdx, 'location');
 
-        const invSec = state.index.inventory;
-        const dumpSec = state.index.spool_dump_rows;
-        const invRows = (state.index.invByKey && state.index.invByKey.get(key)) || [];
-        const dumpRows = (state.index.dumpByKey && state.index.dumpByKey.get(key)) || [];
+        let locPill;
+        if (st.place === 'cancelled') locPill = { cls: 'spill-red', text: t('lblCancelled') };
+        else if (st.place === 'workshop') locPill = { cls: 'spill-yellow', text: t('lblWorkshop') };
+        else if (st.place === 'site') locPill = { cls: 'spill-green', text: t('pillSite') };
+        else if (st.place === 'laydown') locPill = { cls: 'spill-yellow', text: locationLabel(loc, st) };
+        else locPill = { cls: 'spill-neutral', text: t('lblLocUnknown') };
 
-        // 1. Location badge
-        let locPill = { cls: 'spill-neutral', text: t('notRecorded') };
-        let anyInvOnSite = false;
-        let firstInvLoc = '';
-        if (invRows.length > 0) {
-          for (const ri of invRows) {
-            const lv = getFirstStr(invSec, ri, ['location', 'loc', 'storage_location', 'area_loc']);
-            if (!firstInvLoc && lv) firstInvLoc = lv;
-            if (isLocOnSiteText(lv)) anyInvOnSite = true;
-          }
-          if (anyInvOnSite) locPill = { cls: 'spill-green', text: t('pillSite') };
-          else if (firstInvLoc) locPill = { cls: 'spill-yellow', text: firstInvLoc };
-          else locPill = { cls: 'spill-neutral', text: t('notRecorded') };
-        } else if (!invSec || invSec.rows.length === 0) {
-          // Graceful fallback if older bundle without inventory section
-          const fallbackLoc = getStr(spl, splIdx, 'location');
-          if (isLocOnSiteText(fallbackLoc)) { anyInvOnSite = true; locPill = { cls: 'spill-green', text: fallbackLoc || t('pillSite') }; }
-          else if (fallbackLoc) { firstInvLoc = fallbackLoc; locPill = { cls: 'spill-yellow', text: fallbackLoc }; }
-        }
-
-        // 2. Erection badge
         const erectedDate = getStr(spl, splIdx, 'erected_date');
         const erectedRaw = getStr(spl, splIdx, 'erected_raw');
-        let erectPill = { cls: 'spill-neutral', text: t('unknownVal') };
-        let erectState = 'none'; // 'erected' | 'unknown' | 'nodate' | 'not_in_dump'
-        if (dumpSec && dumpSec.rows.length > 0 && dumpRows.length === 0) {
-          erectPill = { cls: 'spill-neutral', text: t('unknownVal') };
-          erectState = 'not_in_dump';
-        } else if (erectedDate) {
-          erectPill = { cls: 'spill-green', text: t('erectedOk') + ' · ' + erectedDate };
-          erectState = 'erected';
-        } else if (erectedRaw) {
-          erectPill = { cls: 'spill-neutral', text: t('unknownVal') + ' (' + erectedRaw + ')' };
-          erectState = 'unknown';
-        } else {
-          erectPill = { cls: 'spill-red', text: t('noErectDate') };
-          erectState = 'nodate';
-        }
+        let erectPill, erectState;
+        if (erectedDate) { erectPill = { cls: 'spill-green', text: t('erectedOk') }; erectState = 'erected'; }
+        else if (erectedRaw) { erectPill = { cls: 'spill-neutral', text: t('unknownVal') + ' (' + erectedRaw + ')' }; erectState = 'unknown'; }
+        else { erectPill = { cls: 'spill-red', text: t('noErectDate') }; erectState = 'nodate'; }
 
-        // 3. Field Welds badge
-        const wInfo = computeSpoolWelds(iso, spool);
+        const cacheKey = makeSpoolKey(iso, spool);
+        let wInfo = state.weldCache.get(cacheKey);
+        if (!wInfo) { wInfo = computeSpoolWelds(iso, spool); state.weldCache.set(cacheKey, wInfo); }
+        let fwTotal, fwDone, fwKnown;
+        if (wInfo.hasRows) { fwTotal = wInfo.fieldTotal; fwDone = wInfo.fieldDone; fwKnown = true; }
+        else {
+          fwTotal = getNum(spl, splIdx, 'fw_total');
+          fwDone = getNum(spl, splIdx, 'fw_done');
+          fwKnown = !!fwTotal;
+        }
         let fwPill;
-        if (wInfo.hasRows) {
-          if (wInfo.fieldTotal === 0) fwPill = { cls: 'spill-neutral', text: t('fwPillNone') };
-          else if (wInfo.fieldDone >= wInfo.fieldTotal) fwPill = { cls: 'spill-green', text: t('fwPillPrefix') + ' ' + wInfo.fieldDone + ' / ' + wInfo.fieldTotal };
-          else fwPill = { cls: 'spill-red', text: t('fwPillPrefix') + ' ' + wInfo.fieldDone + ' / ' + wInfo.fieldTotal };
-        } else {
-          // Fallback to spools summary columns if welds section not present
-          const fwTot = getNum(spl, splIdx, 'fw_total');
-          const fwDn = getNum(spl, splIdx, 'fw_done');
-          if (!fwTot) fwPill = { cls: 'spill-neutral', text: t('fwPillNone') };
-          else if ((fwDn || 0) >= fwTot) fwPill = { cls: 'spill-green', text: t('fwPillPrefix') + ' ' + (fwDn || 0) + ' / ' + fwTot };
-          else fwPill = { cls: 'spill-red', text: t('fwPillPrefix') + ' ' + (fwDn || 0) + ' / ' + fwTot };
-        }
+        if (!fwKnown || !fwTotal) fwPill = { cls: 'spill-neutral', text: t('fwPillNone') };
+        else fwPill = {
+          cls: (fwDone || 0) >= fwTotal ? 'spill-green' : 'spill-red',
+          text: t('fwPillPrefix'),
+          num: (fwDone || 0) + '/' + fwTotal
+        };
 
-        return { iso, spool, invRows, dumpRows, wInfo, locPill, erectPill, erectState, fwPill, anyInvOnSite, firstInvLoc };
+        return { iso, spool, st, wInfo, locPill, erectPill, erectState, fwPill };
       }
 
-      function renderFullSpoolCardHtml(splIdx) {
+
+      /* TP stage columns in TP Technip order: [column, English, Arabic] */
+      const TP_STAGES = [
+        ['clear_welding', 'Clear Welding', 'إنهاء اللحام'],
+        ['ndt', 'NDT', 'فحص NDT'],
+        ['clear_ndt', 'Clear NDT', 'إنهاء NDT'],
+        ['fc', 'FC — Finish Construction', 'FC — إنهاء الإنشاء'],
+        ['internal_wth', 'Internal WTH', 'المشي الداخلي WTH'],
+        ['rfi_wth', 'RFI WTH', 'طلب فحص WTH'],
+        ['rfi_clear', 'RFI Clear', 'إنهاء طلب الفحص'],
+        ['tpc', 'TPC', 'TPC'],
+        ['ten_review', 'TEN Review', 'مراجعة TEN'],
+        ['ano_review', 'ANO Review', 'مراجعة ANO'],
+        ['release', 'Release for Hydrotest', 'الإفراج للاختبار'],
+        ['h_test', 'Hydrotest', 'الاختبار الهيدرو'],
+        ['ptj_reinest', 'PTJ Reinstatement', 'إعادة تركيب PTJ'],
+        ['reinst', 'Reinstatement', 'إعادة التركيب'],
+        ['air_blowing', 'Air Blowing', 'نفخ الهواء'],
+        ['ipl', 'IPL', 'IPL'],
+        ['opl', 'OPL', 'OPL'],
+        ['seal_const', 'Seal (Construction)', 'ختم الإنشاء'],
+        ['seal_qc', 'Seal (QC)', 'ختم الجودة'],
+        ['asbuilt_req', 'As-Built Request', 'طلب الأزبيلت'],
+        ['target_date', 'Target Date', 'التاريخ المستهدف']
+      ];
+      const TP_STATUS = {
+        'UC':     { ar: 'تحت الإنشاء', en: 'Under Construction', cls: 'spill-yellow', col: '' },
+        'FC':     { ar: 'خلص إنشاء', en: 'Finish Construction', cls: 'spill-green', col: 'fc' },
+        'NDT':    { ar: 'فحص NDT', en: 'NDT', cls: 'spill-yellow', col: 'ndt' },
+        'RFI WT': { ar: 'طلب فحص WTH', en: 'RFI WTH', cls: 'spill-yellow', col: 'rfi_wth' },
+        'TPC':    { ar: 'TPC', en: 'TPC', cls: 'spill-neutral', col: 'tpc' },
+        'ANO':    { ar: 'مراجعة ANO', en: 'ANO Review', cls: 'spill-neutral', col: 'ano_review' },
+        'REL':    { ar: 'الإفراج للاختبار', en: 'Released for Hydrotest', cls: 'spill-green', col: 'release' },
+        'IPL':    { ar: 'IPL', en: 'IPL', cls: 'spill-neutral', col: 'ipl' },
+        'OPL':    { ar: 'OPL', en: 'OPL', cls: 'spill-neutral', col: 'opl' },
+        'AIR':    { ar: 'نفخ الهواء', en: 'Air Blowing', cls: 'spill-green', col: 'air_blowing' },
+        'REI':    { ar: 'إعادة التركيب', en: 'Reinstatement', cls: 'spill-green', col: 'reinst' }
+      };
+      function tpStageInfo(tp) {
+        const cSec = state.index && state.index.circuits;
+        const rows = (cSec && tp && state.index.circuitsByTp.get(String(tp).toLowerCase())) || [];
+        if (!rows.length) {
+          return { found: false, status: '', label: t('tpNotInSheet'), cls: 'spill-neutral', date: '', area: '', mat: '', timelineHtml: '' };
+        }
+        const ri = rows[0];
+        const status = getStr(cSec, ri, 'circuit_status');
+        const area = getStr(cSec, ri, 'area');
+        let mat = getStr(cSec, ri, 'mat');
+        if (!mat || mat === '#N/A') mat = '';
+        const spec = TP_STATUS[status] || null;
+        let label = spec ? (state.lang === 'ar' ? spec.ar : spec.en) : (status || t('unknownVal'));
+        if (status && label !== status) label += ' (' + status + ')';
+        let date = spec && spec.col ? getStr(cSec, ri, spec.col) : '';
+        const dated = [];
+        for (const [col, en, ar] of TP_STAGES) {
+          const v = getStr(cSec, ri, col);
+          if (v) dated.push({ col, name: state.lang === 'ar' ? ar : en, date: v });
+        }
+        if (!date && status !== 'UC' && dated.length) {
+          const nonTarget = dated.filter((d) => d.col !== 'target_date');
+          if (nonTarget.length) date = nonTarget[nonTarget.length - 1].date;
+        }
+        const cls = spec ? spec.cls : (status ? 'spill-neutral' : 'spill-neutral');
+        // Timeline: every dated stage + the first upcoming stage, nothing raw.
+        let timelineHtml = '';
+        if (dated.length) {
+          const datedCols = new Set(dated.map((d) => d.col));
+          let nextShown = false;
+          const items = [];
+          for (const [col, en, ar] of TP_STAGES) {
+            if (col === 'target_date') continue;
+            const name = state.lang === 'ar' ? ar : en;
+            const v = getStr(cSec, ri, col);
+            if (v) {
+              items.push('<li class="done"><span class="tl-dot"></span><span class="tl-name">' + escHtml(name) + '</span><span class="tl-date">' + escHtml(fmtDate(v)) + '</span></li>');
+            } else if (!nextShown) {
+              nextShown = true;
+              items.push('<li class="next pending"><span class="tl-dot"></span><span class="tl-name">' + escHtml(name) + '</span><span class="tl-date">—</span></li>');
+            }
+          }
+          const target = getStr(cSec, ri, 'target_date');
+          if (target) {
+            items.push('<li class="pending"><span class="tl-dot"></span><span class="tl-name">' + escHtml(state.lang === 'ar' ? 'التاريخ المستهدف' : 'Target Date') + '</span><span class="tl-date">' + escHtml(fmtDate(target)) + '</span></li>');
+          }
+          timelineHtml = '<ol class="tp-timeline">' + items.join('') + '</ol>';
+        }
+        return { found: true, status, label, cls, date, area, mat, timelineHtml };
+      }
+      function navChipHtml(mode, val, label, displayVal) {
+        return '<button type="button" class="nav-chip" data-nav-mode="' + mode + '" data-nav-val="' + escAttr(val) + '" title="' + escAttr(displayVal || val) + '">' +
+          '<span class="nav-chip-lbl">' + escHtml(label) + '</span><span>' + escHtml(displayVal || val) + '</span></button>';
+      }
+      function registerLazy(kind, payload) {
+        const id = 'lz' + (++state.lazySeq);
+        state.lazyGroups.set(id, { kind, payload });
+        return id;
+      }
+      function aggregateSpools(indices) {
         const spl = state.index.spools;
-        const invSec = state.index.inventory;
-        const dumpSec = state.index.spool_dump_rows;
+        const agg = { total: indices.length, erected: 0, onSite: 0, laydown: 0, cancelled: 0, totalLen: 0, erectLen: 0, maxDia: 0,
+          revs: new Set(), mats: new Set(), paints: new Set(), areas: new Set(), isos: new Set(), tps: new Map() };
+        for (const idx of indices) {
+          const st = getSpoolStatus(spl, idx);
+          const len = getNum(spl, idx, 'length_m') || 0;
+          agg.totalLen += len;
+          if (st.isErected) { agg.erected++; agg.erectLen += len; }
+          if (st.place === 'site') agg.onSite++;
+          else if (st.place === 'laydown') agg.laydown++;
+          else if (st.place === 'cancelled') agg.cancelled++;
+          const dNum = parseFloat(getStr(spl, idx, 'dia').replace(/[^0-9.]/g, ''));
+          if (Number.isFinite(dNum) && dNum > agg.maxDia) agg.maxDia = dNum;
+          const r = getStr(spl, idx, 'iso_rev'); if (r) agg.revs.add(r);
+          const m = getStr(spl, idx, 'matrl'); if (m) agg.mats.add(m);
+          const p = getStr(spl, idx, 'paint'); if (p) agg.paints.add(p);
+          const a = getStr(spl, idx, 'area'); if (a) agg.areas.add(a);
+          const iso = getStr(spl, idx, 'iso'); if (iso) agg.isos.add(iso);
+          const rawTp = getStr(spl, idx, 'testpack');
+          for (const tp of spoolTpsOf(spl, idx)) {
+            if (!agg.tps.has(tp.toLowerCase())) agg.tps.set(tp.toLowerCase(), { tp, raw: rawTp });
+          }
+        }
+        agg.pct = agg.totalLen > 0 ? Math.min(100, Math.round((agg.erectLen / agg.totalLen) * 100))
+          : (agg.total > 0 ? Math.round((agg.erected / agg.total) * 100) : 0);
+        return agg;
+      }
+      function metaSpan(label, valueHtml) {
+        return '<span>' + escHtml(label) + ': <strong>' + valueHtml + '</strong></span>';
+      }
+
+      /* Spool body: only what the head (and line/TP head) does not already show. */
+      function renderSpoolDetailsHtml(splIdx, standalone) {
+        const spl = state.index.spools;
         const info = computeSpoolBadgesAndDetails(splIdx);
-        const len = getNum(spl, splIdx, 'length_m');
-        const isoRev = getStr(spl, splIdx, 'iso_rev');
-        const revStatus = getStr(spl, splIdx, 'revision_status');
-
-        // Distinct barcodes from inventory + spool_dump_rows (+ spools fallback)
-        const bcSet = new Set();
-        const addBc = (v) => { if (v) bcSet.add(v); };
-        for (const ri of info.invRows) addBc(getFirstStr(invSec, ri, ['barcode', 'bar_code', 'BARCODE']));
-        for (const ri of info.dumpRows) addBc(getFirstStr(dumpSec, ri, ['barcode', 'bar_code', 'BARCODE']));
-        if (bcSet.size === 0) addBc(getStr(spl, splIdx, 'barcode'));
-        const barcodes = Array.from(bcSet);
-
-        const valOrMuted = (v) => v ? escHtml(v) : '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>';
-
-        // Section 4: Inventory collapsible
-        let invBodyHtml = '';
-        if (info.invRows.length === 0) {
-          invBodyHtml = '<div class="scard-empty-msg">' + escHtml(t('noInvRows')) + '</div>';
-        } else {
-          invBodyHtml = info.invRows.map((ri, idxNum) => {
-            const loc = getFirstStr(invSec, ri, ['location', 'loc', 'storage_location']);
-            const r1n = getFirstStr(invSec, ri, ['sr1_no', 'receipt1_no', 'rec1_no', 'sr1']);
-            const r1d = getFirstStr(invSec, ri, ['sr1_date', 'receipt1_date', 'rec1_date']);
-            const r2n = getFirstStr(invSec, ri, ['sr2_no', 'receipt2_no', 'rec2_no', 'sr2']);
-            const r2d = getFirstStr(invSec, ri, ['sr2_date', 'receipt2_date', 'rec2_date']);
-            const r3n = getFirstStr(invSec, ri, ['sr3_no', 'receipt3_no', 'rec3_no', 'sr3']);
-            const r3d = getFirstStr(invSec, ri, ['sr3_date', 'receipt3_date', 'rec3_date']);
-            const bunker = getFirstStr(invSec, ri, ['bunker_date', 'bunker', 'banker_date']);
-            const size = getFirstStr(invSec, ri, ['size', 'dia', 'diameter', 'nps']);
-            const notes = getFirstStr(invSec, ri, ['notes', 'note', 'remarks', 'remark', 'comment']);
-            const fmtRec = (n, d) => {
-              if (!n && !d) return '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>';
-              return '<span class="ltr">' + escHtml([n, d].filter(Boolean).join(' · ')) + '</span>';
-            };
-            return (
-              (info.invRows.length > 1 ? '<div style="font-size:12.5px;font-weight:700;color:var(--accent);margin:4px 0;">#' + (idxNum + 1) + '</div>' : '') +
-              '<table class="scard-tbl">' +
-                '<tr><th>' + escHtml(t('invLoc')) + '</th><td>' + valOrMuted(loc) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('invRec1')) + '</th><td>' + fmtRec(r1n, r1d) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('invRec2')) + '</th><td>' + fmtRec(r2n, r2d) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('invRec3')) + '</th><td>' + fmtRec(r3n, r3d) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('invBunker')) + '</th><td class="ltr">' + valOrMuted(bunker) + '</td></tr>' +
-                (size ? '<tr><th>' + escHtml(t('invSize')) + '</th><td class="ltr">' + escHtml(size) + '</td></tr>' : '') +
-                (notes ? '<tr><th>' + escHtml(t('invNotes')) + '</th><td>' + escHtml(notes) + '</td></tr>' : '') +
-              '</table>'
-            );
-          }).join('');
+        const kv = [];
+        const addKv = (label, valueHtml) => kv.push(
+          '<div class="scard-kv"><span class="scard-k">' + escHtml(label) + '</span><span class="scard-v">' + valueHtml + '</span></div>');
+        if (standalone) {
+          // Barcode search has no line head above, so line-level data lives here once.
+          addKv(t('sdIsoRev'), '<span class="mono ltr">' + escHtml(getStr(spl, splIdx, 'iso_rev') || '—') + '</span>');
+          addKv(t('sdMat'), escHtml(getStr(spl, splIdx, 'matrl') || '—'));
+          addKv(t('sdPaint'), renderPaintWithSwatch(getStr(spl, splIdx, 'paint'), info.iso));
+        }
+        const dia = getStr(spl, splIdx, 'dia');
+        addKv(t('sdDia'), '<span class="ltr num">' + escHtml(dia ? dia + '"' : '—') + '</span>');
+        const eDate = getStr(spl, splIdx, 'erected_date');
+        const eRaw = getStr(spl, splIdx, 'erected_raw');
+        addKv(t('sdErect'), eDate
+          ? '<span class="scard-v ok ltr num">' + escHtml(fmtDate(eDate)) + '</span>'
+          : (eRaw ? '<span class="scard-v muted">' + escHtml(t('unknownVal')) + ' (' + escHtml(eRaw) + ')</span>'
+                  : '<span class="scard-v err">' + escHtml(t('noErectDate')) + '</span>'));
+        const sr3No = getStr(spl, splIdx, 'sr3_no');
+        const sr3Date = getStr(spl, splIdx, 'sr3_date');
+        addKv(t('lblSr3No'), '<span class="mono ltr">' + escHtml(sr3No || '—') + '</span>');
+        addKv(t('lblSr3Date'), '<span class="ltr num">' + escHtml(sr3Date ? fmtDate(sr3Date) : '—') + '</span>');
+        const toSite = getStr(spl, splIdx, 'to_site_date');
+        if (toSite && toSite !== sr3Date) {
+          addKv(t('sdToSite'), '<span class="ltr num">' + escHtml(fmtDate(toSite)) + '</span>');
         }
 
-        // Section 5: Spool Details collapsible (from spool_dump_rows — ZERO insulation!)
-        let dumpBodyHtml = '';
-        if (info.dumpRows.length === 0) {
-          dumpBodyHtml = '<div class="scard-empty-msg">' + escHtml(t('noDumpRows')) + '</div>';
-        } else {
-          dumpBodyHtml = info.dumpRows.map((ri, idxNum) => {
-            const matrl = getFirstStr(dumpSec, ri, ['matrl', 'material', 'mat']);
-            const paint = getFirstStr(dumpSec, ri, ['paint', 'paint_system', 'painting']);
-            const dia = getFirstStr(dumpSec, ri, ['dia', 'size', 'diameter', 'nps']);
-            const eDate = getFirstStr(dumpSec, ri, ['erected_date', 'erection_date']);
-            const eRaw = getFirstStr(dumpSec, ri, ['erected_raw', 'erection_raw']);
-            const toSite = getFirstStr(dumpSec, ri, ['to_site_date', 'site_date', 'delivery_date']);
-            const rStat = getFirstStr(dumpSec, ri, ['revision_status', 'rev_status']);
-            const hold = getFirstStr(dumpSec, ri, ['hold_status', 'hold']);
-            let erectHtml;
-            if (eDate) erectHtml = '<span class="scard-v ok ltr">' + escHtml(eDate) + '</span>';
-            else if (eRaw) erectHtml = '<span class="scard-v muted">' + escHtml(t('unknownVal')) + ' (' + escHtml(eRaw) + ')</span>';
-            else erectHtml = '<span class="scard-v err">' + escHtml(t('noErectDate')) + '</span>';
-
-            return (
-              (info.dumpRows.length > 1 ? '<div style="font-size:12.5px;font-weight:700;color:var(--accent);margin:4px 0;">#' + (idxNum + 1) + '</div>' : '') +
-              '<table class="scard-tbl">' +
-                '<tr><th>' + escHtml(t('sdMat')) + '</th><td>' + valOrMuted(matrl) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('sdPaint')) + '</th><td>' + renderPaintWithSwatch(paint, info.iso) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('sdDia')) + '</th><td class="ltr">' + valOrMuted(dia) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('sdErect')) + '</th><td>' + erectHtml + '</td></tr>' +
-                '<tr><th>' + escHtml(t('sdToSite')) + '</th><td class="ltr">' + valOrMuted(toSite) + '</td></tr>' +
-                '<tr><th>' + escHtml(t('sdRev')) + '</th><td>' + valOrMuted(rStat) + '</td></tr>' +
-                (hold ? '<tr><th>' + escHtml(t('sdHold')) + '</th><td>' + escHtml(hold) + '</td></tr>' : '') +
-              '</table>'
-            );
-          }).join('');
-        }
-
-        // Section 6: Welds collapsible
-        let weldsBodyHtml = '';
         const w = info.wInfo;
+        let weldsHtml;
         if (!w.hasRows) {
-          weldsBodyHtml = '<div class="scard-empty-msg">' + escHtml(t('noWeldsRows')) + '</div>';
+          weldsHtml = '<div class="scard-empty-msg">' + escHtml(t('noWeldsRows')) + '</div>';
         } else if (w.allCancelled) {
-          weldsBodyHtml = '<div class="scard-empty-msg">' + escHtml(t('allWeldsCancelled')) + ' (' + w.cancelledCount + ')</div>';
+          weldsHtml = '<div class="scard-empty-msg">' + escHtml(t('allWeldsCancelled')) + ' (<span class="ltr num">' + w.cancelledCount + '</span>)</div>';
         } else {
           const cancNote = w.cancelledCount > 0
-            ? '<div class="scard-empty-msg" style="margin-bottom:6px;">' + escHtml(t('weldsCancelledExcluded')(w.cancelledCount)) + '</div>'
-            : '';
-          const wSummary =
-            '<div class="scard-kv-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:8px;">' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('weldsTotalLbl')) + '</span><span class="scard-v num">' + w.total + '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('weldsFieldLbl')) + '</span><span class="scard-v num">' + w.fieldTotal + '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('weldsDoneLbl')) + '</span><span class="scard-v num ltr">' + w.fieldDone + ' / ' + w.fieldTotal + '</span></div>' +
-            '</div>';
+            ? '<div class="scard-empty-msg" style="margin-bottom:6px;">' + escHtml(t('weldsCancelledExcluded')(w.cancelledCount)) + '</div>' : '';
           const wRows = w.items.map((it) => {
             const stHtml = it.replaced
               ? '<span class="scard-v muted">' + escHtml(t('wReplaced')) + '</span>'
               : (it.isDone ? '<span class="scard-v ok">' + escHtml(t('wDone')) + '</span>' : '<span class="scard-v err">' + escHtml(t('wPending')) + '</span>');
-            return (
-              '<tr' + (it.replaced ? ' class="w-replaced"' : '') + '>' +
-                '<td class="mono ltr">' + escHtml(it.no) + '</td>' +
-                '<td class="ltr">' + escHtml(Array.from(it.cats).join(', ') || '—') + '</td>' +
-                '<td class="ltr">' + escHtml(Array.from(it.types).join(', ') || '—') + '</td>' +
-                '<td class="mono ltr">' + escHtml(it.date || '—') + '</td>' +
-                '<td>' + stHtml + '</td>' +
-              '</tr>'
-            );
+            return '<tr' + (it.replaced ? ' class="w-replaced"' : '') + '>' +
+              '<td class="mono ltr">' + escHtml(it.no) + '</td>' +
+              '<td class="ltr">' + escHtml(Array.from(it.cats).join(', ') || '—') + '</td>' +
+              '<td class="ltr">' + escHtml(Array.from(it.types).join(', ') || '—') + '</td>' +
+              '<td class="mono ltr num">' + escHtml(it.date ? fmtDate(it.date) : '—') + '</td>' +
+              '<td>' + stHtml + '</td></tr>';
           }).join('');
-          weldsBodyHtml = cancNote + wSummary +
-            '<table class="scard-tbl scard-welds-tbl">' +
-              '<thead><tr>' +
-                '<th>' + escHtml(t('wColNo')) + '</th>' +
-                '<th>' + escHtml(t('wColCat')) + '</th>' +
-                '<th>' + escHtml(t('wColType')) + '</th>' +
-                '<th>' + escHtml(t('wColDate')) + '</th>' +
-                '<th>' + escHtml(t('wColStatus')) + '</th>' +
-              '</tr></thead><tbody>' + wRows + '</tbody>' +
-            '</table>';
+          weldsHtml = cancNote +
+            '<table class="scard-tbl scard-welds-tbl"><thead><tr>' +
+              '<th>' + escHtml(t('wColNo')) + '</th><th>' + escHtml(t('wColCat')) + '</th>' +
+              '<th>' + escHtml(t('wColType')) + '</th><th>' + escHtml(t('wColDate')) + '</th>' +
+              '<th>' + escHtml(t('wColStatus')) + '</th></tr></thead><tbody>' + wRows + '</tbody></table>';
         }
 
-        // Section 7: Conflict Alerts (only on actual conflicts!)
         const alerts = [];
-        if (info.invRows.length > 1) alerts.push(t('alertMultiInv')(info.invRows.length));
-        if (isRevCancelled(revStatus)) alerts.push(t('alertCancelledRev'));
+        if (info.st.isCancelled) alerts.push(t('alertCancelledRev'));
         if (info.erectState !== 'erected' && w.fieldDone > 0) alerts.push(t('alertWeldNoErect'));
-        if (info.erectState === 'erected' && info.invRows.length > 0 && !info.anyInvOnSite) alerts.push(t('alertErectNotSite'));
-        const alertsHtml = alerts.length > 0
-          ? '<div class="scard-alerts">' + alerts.map((a) => '<div>⚠ ' + escHtml(a) + '</div>').join('') + '</div>'
-          : '';
+        if (info.erectState === 'erected' && info.st.place !== 'site' && !info.st.isCancelled) alerts.push(t('alertErectNotSite'));
+        const alertsHtml = alerts.length
+          ? '<div class="scard-alerts">' + alerts.map((a) => '<div>⚠ ' + escHtml(a) + '</div>').join('') + '</div>' : '';
 
-        return (
-          '<div class="scard">' +
-            '<div class="scard-title"><span>' + escHtml(info.iso || '—') + '</span><span class="scard-title-spool">' + escHtml(info.spool || '—') + '</span></div>' +
-            '<div class="scard-pills">' +
-              '<span class="spill ' + info.locPill.cls + '">' + escHtml(info.locPill.text) + '</span>' +
-              '<span class="spill ' + info.erectPill.cls + '">' + escHtml(info.erectPill.text) + '</span>' +
-              '<span class="spill ' + info.fwPill.cls + '">' + escHtml(info.fwPill.text) + '</span>' +
-            '</div>' +
-            '<div class="scard-kv-grid">' +
-              '<div class="scard-kv full"><span class="scard-k">' + escHtml(t('sdBarcodes')) + '</span><span class="scard-v mono ltr">' +
-                (barcodes.length > 0 ? escHtml(barcodes.join(' , ')) : '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>') +
-              '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('sdLength')) + '</span><span class="scard-v num">' +
-                (len !== null ? escHtml(formatNum(len)) + ' ' + escHtml(t('lblLengthUnit')) : '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>') +
-              '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('sdIsoRev')) + '</span><span class="scard-v mono ltr">' +
-                (isoRev ? escHtml(isoRev) : '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>') +
-              '</span></div>' +
-            '</div>' +
-            '<details class="scard-det"><summary>' + escHtml(t('secInventory')) + ' (' + info.invRows.length + ')</summary><div class="scard-det-body">' + invBodyHtml + '</div></details>' +
-            '<details class="scard-det"><summary>' + escHtml(t('secSpoolDetails')) + ' (' + info.dumpRows.length + ')</summary><div class="scard-det-body">' + dumpBodyHtml + '</div></details>' +
-            '<details class="scard-det"><summary>' + escHtml(t('secWelds')) + ' (' + w.total + ')</summary><div class="scard-det-body">' + weldsBodyHtml + '</div></details>' +
-            alertsHtml +
-          '</div>'
-        );
+        return '<div class="scard">' +
+          '<div class="scard-kv-grid">' + kv.join('') + '</div>' +
+          '<details class="scard-det"><summary>' + escHtml(t('secWelds')) + ' (<span class="ltr num">' + w.total + '</span>)</summary>' +
+          '<div class="scard-det-body">' + weldsHtml + '</div></details>' +
+          alertsHtml + '</div>';
       }
 
-      function getCircuitInfoHtml(tp) {
-        const cSec = state.index && state.index.circuits;
-        if (!cSec || !tp) return { badgeHtml: '', datesRowsHtml: '' };
-        const rows = state.index.circuitsByTp.get(tp.toLowerCase()) || [];
-        if (rows.length === 0) return { badgeHtml: '', datesRowsHtml: '' };
-        const ri = rows[0];
-        const stage = getFirstStr(cSec, ri, ['status', 'stage', 'current_stage', 'phase', 'state']);
-        const stageDate = getFirstStr(cSec, ri, ['stage_date', 'status_date', 'date', 'last_date', 'updated_date']);
-        const badgeHtml = stage
-          ? '<span class="spill spill-green">' + escHtml(stage) + (stageDate ? ' · ' + escHtml(stageDate) : '') + '</span>'
-          : '';
-        // Collect all date/stage columns present in circuits
-        const skipCols = new Set(['testpack', 'test_pack', 'circuit', 'circuit_no', 'tp', 'TP', 'status', 'stage', 'current_stage', 'phase', 'state', 'area', 'AREA']);
-        const pairs = [];
-        for (const col of cSec.columns) {
-          if (skipCols.has(col)) continue;
-          const v = getStr(cSec, ri, col);
-          if (v) pairs.push('<div class="scard-kv"><span class="scard-k">' + escHtml(col) + '</span><span class="scard-v mono ltr">' + escHtml(v) + '</span></div>');
-        }
-        return { badgeHtml, datesRowsHtml: pairs.join('') };
-      }
-
-      function renderSpoolAccordionItem(splIdx, autoOpen) {
+      function renderSpoolAccordionItem(splIdx, opts) {
+        opts = opts || {};
         const spl = state.index.spools;
         const reqOn = state.requestMode.spools;
-        const selSet = state.selected.spools;
+        const isSel = state.selected.spools.has(splIdx);
         const st = getSpoolStatus(spl, splIdx);
-        const isSel = selSet.has(splIdx);
         const info = computeSpoolBadgesAndDetails(splIdx);
         const barcode = getStr(spl, splIdx, 'barcode');
         const len = getNum(spl, splIdx, 'length_m');
-
         const chkHtml = reqOn
           ? '<div class="acc-chk-box" data-stop-acc="1" title="' + escAttr(st.requestable ? '' : st.lockReason) + '">' +
               '<input type="checkbox" class="row-chk" data-idx="' + splIdx + '"' + (isSel ? ' checked' : '') + (!st.requestable ? ' disabled' : '') + ' />' +
-              (!st.requestable ? '<span class="lock-note">' + escHtml(st.place === 'site' ? t('lblOnSiteLock') : '—') + '</span>' : '') +
-            '</div>'
-          : '';
-
-        return (
-          '<div class="acc-item' + (isSel ? ' is-selected' : '') + (autoOpen ? ' open' : '') + '" data-acc-level="spool" data-spl-idx="' + splIdx + '">' +
-            '<div class="acc-head" data-acc-toggle="1">' +
-              chkHtml +
-              '<div class="acc-head-main">' +
-                '<div class="acc-code">' +
-                  '<span>' + escHtml(info.spool || '—') + '</span>' +
-                  (barcode ? '<span class="acc-barcode-sub">Barcode: ' + escHtml(barcode) + '</span>' : '') +
-                '</div>' +
-                '<div class="acc-badges">' +
-                  '<span class="spill ' + info.locPill.cls + '">' + escHtml(info.locPill.text) + '</span>' +
-                  '<span class="spill ' + info.erectPill.cls + '">' + escHtml(info.erectPill.text) + '</span>' +
-                  '<span class="spill ' + info.fwPill.cls + '">' + escHtml(info.fwPill.text) + '</span>' +
-                '</div>' +
-                '<div class="acc-meta"><span>' + escHtml(t('sdLength')) + ': ' + (len !== null ? escHtml(formatNum(len)) + ' ' + escHtml(t('lblLengthUnit')) : '—') + '</span></div>' +
-              '</div>' +
-              '<span class="acc-chev" aria-hidden="true">▾</span>' +
-            '</div>' +
-            '<div class="acc-body">' + (autoOpen ? renderFullSpoolCardHtml(splIdx) : '') + '</div>' +
-          '</div>'
-        );
+              (!st.requestable ? '<span class="lock-note">' + escHtml(st.lockReason || '—') + '</span>' : '') +
+            '</div>' : '';
+        let navHtml = '';
+        if (opts.standalone) {
+          const chips = [navChipHtml('iso', info.iso, state.lang === 'ar' ? 'الخط' : 'Line', info.iso)];
+          const rawTp = getStr(spl, splIdx, 'testpack');
+          for (const tp of spoolTpsOf(spl, splIdx)) chips.push(navChipHtml('testpack', rawTp, 'TP', tp));
+          navHtml = '<div class="nav-chip-row">' + chips.join('') + '</div>';
+        }
+        return '<div class="acc-item' + (isSel ? ' is-selected' : '') + (opts.autoOpen ? ' open' : '') +
+            '" data-acc-level="spool" data-spl-idx="' + splIdx + '" data-standalone="' + (opts.standalone ? '1' : '') + '">' +
+          '<div class="acc-head" data-acc-toggle="1">' + chkHtml +
+            '<div class="acc-head-main">' +
+              '<div class="acc-code"><span>' + escHtml(info.spool || '—') + '</span>' +
+                (barcode ? '<span class="acc-barcode-sub">Barcode: ' + escHtml(barcode) + '</span>' : '') + '</div>' +
+              '<div class="acc-badges">' + pillHtml(info.locPill) + pillHtml(info.erectPill) + pillHtml(info.fwPill) + '</div>' +
+              '<div class="acc-meta">' + metaSpan(t('sdLength'),
+                '<span class="ltr num">' + escHtml(len !== null ? formatNum(len) : '—') + '</span> ' + escHtml(t('lblLengthUnit'))) + '</div>' +
+              navHtml +
+            '</div><span class="acc-chev" aria-hidden="true">▾</span>' +
+          '</div>' +
+          '<div class="acc-body">' + (opts.autoOpen ? renderSpoolDetailsHtml(splIdx, !!opts.standalone) : '') + '</div>' +
+        '</div>';
       }
 
-      function renderIsoAccordionItem(isoCode, spoolIndices) {
-        const spl = state.index.spools;
-        let erectedCnt = 0, noDateCnt = 0, unknownCnt = 0, onSiteCnt = 0, totalLen = 0, maxDia = 0;
-        const revs = new Set(), mats = new Set(), paints = new Set();
-
-        for (const idx of spoolIndices) {
-          const eDate = getStr(spl, idx, 'erected_date');
-          const eRaw = getStr(spl, idx, 'erected_raw');
-          if (eDate) erectedCnt++;
-          else if (eRaw) unknownCnt++;
-          else noDateCnt++;
-          const st = getSpoolStatus(spl, idx);
-          if (st.place === 'site') onSiteCnt++;
-          const len = getNum(spl, idx, 'length_m');
-          if (len !== null) totalLen += len;
-          const dNum = parseFloat(getStr(spl, idx, 'dia').replace(/[^0-9.]/g, ''));
-          if (Number.isFinite(dNum) && dNum > maxDia) maxDia = dNum;
-          const r = getStr(spl, idx, 'iso_rev'); if (r) revs.add(r);
-          const m = getStr(spl, idx, 'matrl'); if (m) mats.add(m);
-          const p = getStr(spl, idx, 'paint'); if (p) paints.add(p);
+      function renderIsoAccordionItem(isoCode, spoolIndices, opts) {
+        opts = opts || {};
+        const agg = aggregateSpools(spoolIndices);
+        const paintHtml = agg.paints.size
+          ? Array.from(agg.paints).map((p) => renderPaintWithSwatch(p, isoCode)).join(' · ')
+          : escHtml(t('notRecorded'));
+        let navHtml = '';
+        if (opts.showTpChips && agg.tps.size) {
+          navHtml = '<div class="nav-chip-row">' +
+            Array.from(agg.tps.values()).map((x) => navChipHtml('testpack', x.raw, 'TP', x.tp)).join('') + '</div>';
         }
-        const pct = spoolIndices.length > 0 ? Math.round((erectedCnt / spoolIndices.length) * 100) : 0;
-        const sortedSpools = spoolIndices.slice().sort((a, b) => getStr(spl, a, 'spool').localeCompare(getStr(spl, b, 'spool'), undefined, { numeric: true }));
+        const lazyId = registerLazy('iso', { iso: isoCode, indices: spoolIndices });
+        const bodyHtml = opts.autoOpen ? renderLazyBody(lazyId) : '';
+        return '<div class="acc-item' + (opts.autoOpen ? ' open' : '') + '" data-acc-level="iso" data-lazy-id="' + lazyId + '">' +
+          '<div class="acc-head" data-acc-toggle="1"><div class="acc-head-main">' +
+            '<div class="acc-code">' + escHtml(isoCode) + '</div>' +
+            '<div class="acc-meta">' +
+              metaSpan(t('sdIsoRev'), '<span class="mono ltr">' + escHtml(Array.from(agg.revs).join(', ') || '—') + '</span>') +
+              metaSpan(t('sdMat'), escHtml(Array.from(agg.mats).join(', ') || '—')) +
+              '<span>' + escHtml(t('sdPaint')) + ': ' + paintHtml + '</span>' +
+              metaSpan(t('circMaxDia'), '<span class="ltr num">' + escHtml(agg.maxDia > 0 ? agg.maxDia + '"' : '—') + '</span>') +
+              metaSpan(t('circSpools'), '<span class="ltr num">' + agg.total + '</span>') +
+              metaSpan(t('circErected'), '<span class="ltr num">' + agg.erected + '/' + agg.total + '</span>') +
+              (agg.cancelled ? metaSpan(t('lblCancelled'), '<span class="ltr num">' + agg.cancelled + '</span>') : '') +
+              metaSpan(t('circTotalLen'), '<span class="ltr num">' + escHtml(formatNum(agg.totalLen)) + '</span> ' + escHtml(t('lblLengthUnit'))) +
+            '</div>' + navHtml +
+            '<div class="acc-progress"><div class="acc-progress-fill" style="width:' + agg.pct + '%;"></div></div>' +
+          '</div><span class="acc-chev" aria-hidden="true">▾</span></div>' +
+          '<div class="acc-body">' + bodyHtml + '</div></div>';
+      }
 
-        const paintHtml = paints.size > 0
-          ? Array.from(paints).map((p) => renderPaintWithSwatch(p, isoCode)).join(' · ')
-          : '<span class="scard-v muted">' + escHtml(t('notRecorded')) + '</span>';
+      function renderTpAccordionItem(tp, tpIndices, opts) {
+        opts = opts || {};
+        const agg = aggregateSpools(tpIndices);
+        const info = tpStageInfo(tp);
+        const area = info.area || Array.from(agg.areas).join(', ');
+        const mat = info.mat || Array.from(agg.mats).join(', ');
+        const lazyId = registerLazy('tp', { tp, indices: tpIndices, timelineHtml: info.timelineHtml });
+        const bodyHtml = opts.autoOpen ? renderLazyBody(lazyId) : '';
+        const stagePill = '<span class="spill ' + info.cls + '">' + escHtml(info.label) +
+          (info.date ? ' · <span class="ltr num">' + escHtml(fmtDate(info.date)) + '</span>' : '') + '</span>';
+        return '<div class="acc-item' + (opts.autoOpen ? ' open' : '') + '" data-acc-level="tp" data-lazy-id="' + lazyId + '">' +
+          '<div class="acc-head" data-acc-toggle="1"><div class="acc-head-main">' +
+            '<div class="acc-code">' + escHtml(tp) + '</div>' +
+            '<div class="acc-badges">' + stagePill + '</div>' +
+            '<div class="acc-meta">' +
+              (area ? metaSpan(t('circArea'), '<span class="ltr">' + escHtml(area) + '</span>') : '') +
+              (mat ? metaSpan(t('sdMat'), escHtml(mat)) : '') +
+              metaSpan(t('circLines'), '<span class="ltr num">' + agg.isos.size + '</span>') +
+              metaSpan(t('circSpools'), '<span class="ltr num">' + agg.total + '</span>') +
+              metaSpan(t('circErected'), '<span class="ltr num">' + agg.erected + '/' + agg.total + '</span>') +
+              metaSpan(t('pillSite'), '<span class="ltr num">' + agg.onSite + '</span>') +
+              metaSpan(t('pillLaydown'), '<span class="ltr num">' + agg.laydown + '</span>') +
+              (agg.cancelled ? metaSpan(t('lblCancelled'), '<span class="ltr num">' + agg.cancelled + '</span>') : '') +
+              metaSpan(t('circTotalLen'), '<span class="ltr num">' + escHtml(formatNum(agg.totalLen)) + '</span> ' + escHtml(t('lblLengthUnit'))) +
+            '</div>' +
+            '<div class="acc-progress"><div class="acc-progress-fill" style="width:' + agg.pct + '%;"></div></div>' +
+          '</div><span class="acc-chev" aria-hidden="true">▾</span></div>' +
+          '<div class="acc-body">' + bodyHtml + '</div></div>';
+      }
 
-        const summaryCard =
-          '<div class="acc-summary-card">' +
-            '<div class="scard-kv-grid">' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('sdIsoRev')) + '</span><span class="scard-v mono ltr">' + escHtml(Array.from(revs).join(', ') || '—') + '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('sdMat')) + '</span><span class="scard-v">' + escHtml(Array.from(mats).join(', ') || '—') + '</span></div>' +
-              '<div class="scard-kv full"><span class="scard-k">' + escHtml(t('sdPaint')) + '</span><span class="scard-v">' + paintHtml + '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circMaxDia')) + '</span><span class="scard-v ltr">' + (maxDia > 0 ? maxDia + '"' : '—') + '</span></div>' +
-              '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circSpools')) + ' / ' + escHtml(t('circTotalLen')) + '</span><span class="scard-v num">' + spoolIndices.length + ' · ' + escHtml(formatNum(totalLen)) + ' ' + escHtml(t('lblLengthUnit')) + '</span></div>' +
-            '</div>' +
-          '</div>';
-
-        return (
-          '<div class="acc-item" data-acc-level="iso">' +
-            '<div class="acc-head" data-acc-toggle="1">' +
-              '<div class="acc-head-main">' +
-                '<div class="acc-code">' + escHtml(isoCode) + '</div>' +
-                '<div class="acc-meta">' +
-                  '<span>' + escHtml(t('circSpools')) + ': <strong>' + spoolIndices.length + '</strong></span>' +
-                  '<span>' + escHtml(t('circErected')) + ': <strong>' + erectedCnt + '</strong></span>' +
-                  '<span>' + escHtml(t('circNoDate')) + ': <strong>' + noDateCnt + '</strong></span>' +
-                  (unknownCnt > 0 ? '<span>' + escHtml(t('circUnknown')) + ': <strong>' + unknownCnt + '</strong></span>' : '') +
-                  '<span>' + escHtml(t('circOnSite')) + ': <strong>' + onSiteCnt + '</strong></span>' +
-                  '<span>' + escHtml(formatNum(totalLen)) + ' ' + escHtml(t('lblLengthUnit')) + '</span>' +
-                '</div>' +
-                '<div class="acc-progress"><div class="acc-progress-fill" style="width:' + pct + '%;"></div></div>' +
-              '</div>' +
-              '<span class="acc-chev" aria-hidden="true">▾</span>' +
-            '</div>' +
-            '<div class="acc-body">' +
-              summaryCard +
-              '<div class="acc-list">' + sortedSpools.map((idx) => renderSpoolAccordionItem(idx, false)).join('') + '</div>' +
-            '</div>' +
-          '</div>'
-        );
+      function renderLazyBody(lazyId) {
+        const entry = state.lazyGroups.get(lazyId);
+        if (!entry) return '';
+        const spl = state.index.spools;
+        if (entry.kind === 'iso') {
+          const sorted = entry.payload.indices.slice().sort((a, b) =>
+            getStr(spl, a, 'spool').localeCompare(getStr(spl, b, 'spool'), undefined, { numeric: true }));
+          return '<div class="acc-list">' + sorted.map((idx) => renderSpoolAccordionItem(idx, {})).join('') + '</div>';
+        }
+        if (entry.kind === 'tp') {
+          const byIso = new Map();
+          for (const idx of entry.payload.indices) {
+            const iso = getStr(spl, idx, 'iso') || getStr(spl, idx, 'line') || '—';
+            let arr = byIso.get(iso);
+            if (!arr) { arr = []; byIso.set(iso, arr); }
+            arr.push(idx);
+          }
+          const sortedIsos = Array.from(byIso.keys()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+          const linesHtml = sortedIsos.length
+            ? '<div class="acc-list">' + sortedIsos.map((iso) => renderIsoAccordionItem(iso, byIso.get(iso), {})).join('') + '</div>'
+            : '<div class="scard-empty-msg">' + escHtml(t('tpNoSpools')) + '</div>';
+          return (entry.payload.timelineHtml || '') + linesHtml;
+        }
+        return '';
       }
 
       function renderSpoolsAccordion(indices) {
         const spl = state.index.spools;
         const mode = state.searchMode.spools;
-
-        // Direct barcode search -> show spool cards directly opened (including cancelled spools with cancellation alert)
+        state.lazyGroups.clear();
         if (mode === 'barcode') {
-          dom.spoolsAccordionWrap.innerHTML =
-            '<div class="acc-list">' + indices.map((idx) => renderSpoolAccordionItem(idx, true)).join('') + '</div>';
+          dom.spoolsAccordionWrap.innerHTML = '<div class="acc-list">' +
+            indices.map((idx) => renderSpoolAccordionItem(idx, { autoOpen: true, standalone: true })).join('') + '</div>';
           return;
         }
-
-        // Exclude spools cancelled in revision_status from Circuit & Line aggregations
-        const validIndices = indices.filter((idx) => !isRevCancelled(getStr(spl, idx, 'revision_status')));
-        if (validIndices.length === 0) {
-          // If all matched spools were cancelled, still show them so user sees cancellation alerts
-          dom.spoolsAccordionWrap.innerHTML =
-            '<div class="acc-list">' + indices.map((idx) => renderSpoolAccordionItem(idx, true)).join('') + '</div>';
-          return;
-        }
-
-        // Line / ISO search -> group by ISO -> Spools
         if (mode === 'iso') {
           const byIso = new Map();
-          for (const idx of validIndices) {
+          for (const idx of indices) {
             const iso = getStr(spl, idx, 'iso') || getStr(spl, idx, 'line') || '—';
             let arr = byIso.get(iso);
             if (!arr) { arr = []; byIso.set(iso, arr); }
             arr.push(idx);
           }
           const sortedIsos = Array.from(byIso.keys()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-          dom.spoolsAccordionWrap.innerHTML =
-            '<div class="acc-list">' + sortedIsos.map((iso) => renderIsoAccordionItem(iso, byIso.get(iso))).join('') + '</div>';
+          dom.spoolsAccordionWrap.innerHTML = '<div class="acc-list">' +
+            sortedIsos.map((iso) => renderIsoAccordionItem(iso, byIso.get(iso),
+              { showTpChips: true, autoOpen: sortedIsos.length === 1 })).join('') + '</div>';
           return;
         }
-
-        // Test Pack search -> group by Circuit (Test Pack) -> ISO -> Spools
+        // Test Pack: TP -> lines -> spools. Comma-joined TP cells split into
+        // one group per TP; spools with no TP group under a plain heading.
         const byTp = new Map();
-        for (const idx of validIndices) {
-          const tp = getStr(spl, idx, 'testpack') || '—';
-          let arr = byTp.get(tp);
-          if (!arr) { arr = []; byTp.set(tp, arr); }
-          arr.push(idx);
+        for (const idx of indices) {
+          const tps = spoolTpsOf(spl, idx);
+          if (!tps.length) {
+            let arr = byTp.get('—');
+            if (!arr) { arr = []; byTp.set('—', arr); }
+            arr.push(idx);
+          } else {
+            for (const tp of tps) {
+              let arr = byTp.get(tp);
+              if (!arr) { arr = []; byTp.set(tp, arr); }
+              arr.push(idx);
+            }
+          }
         }
         const sortedTps = Array.from(byTp.keys()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-
-        const html = sortedTps.map((tp) => {
-          const tpIndices = byTp.get(tp);
-          const byIso = new Map();
-          let totalLen = 0, erectLen = 0, remLen = 0, erectedCnt = 0, unknownCnt = 0, noDateCnt = 0;
-          const areas = new Set(), mats = new Set();
-
-          for (const idx of tpIndices) {
-            const iso = getStr(spl, idx, 'iso') || getStr(spl, idx, 'line') || '—';
-            let arr = byIso.get(iso);
-            if (!arr) { arr = []; byIso.set(iso, arr); }
-            arr.push(idx);
-
-            const len = getNum(spl, idx, 'length_m') || 0;
-            totalLen += len;
-            const eDate = getStr(spl, idx, 'erected_date');
-            const eRaw = getStr(spl, idx, 'erected_raw');
-            if (eDate) { erectedCnt++; erectLen += len; }
-            else if (eRaw) { unknownCnt++; remLen += len; }
-            else { noDateCnt++; remLen += len; }
-
-            const a = getStr(spl, idx, 'area'); if (a) areas.add(a);
-            const m = getStr(spl, idx, 'matrl'); if (m) mats.add(m);
-          }
-
-          const pct = totalLen > 0 ? Math.min(100, Math.round((erectLen / totalLen) * 100)) : (tpIndices.length > 0 ? Math.round((erectedCnt / tpIndices.length) * 100) : 0);
-          const cInfo = getCircuitInfoHtml(tp);
-          const sortedIsos = Array.from(byIso.keys()).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-
-          const circCard =
-            '<div class="acc-summary-card">' +
-              (cInfo.badgeHtml ? '<div class="scard-pills">' + cInfo.badgeHtml + '</div>' : '') +
-              '<div class="scard-kv-grid">' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circArea')) + '</span><span class="scard-v">' + escHtml(Array.from(areas).join(', ') || '—') + '</span></div>' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('sdMat')) + '</span><span class="scard-v">' + escHtml(Array.from(mats).join(', ') || '—') + '</span></div>' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circLines')) + ' / ' + escHtml(t('circSpools')) + '</span><span class="scard-v num">' + sortedIsos.length + ' / ' + tpIndices.length + '</span></div>' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circErected')) + ' / ' + escHtml(t('circUnknown')) + ' / ' + escHtml(t('circNoDate')) + '</span><span class="scard-v num">' + erectedCnt + ' / ' + unknownCnt + ' / ' + noDateCnt + '</span></div>' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circTotalLen')) + '</span><span class="scard-v num">' + escHtml(formatNum(totalLen)) + ' ' + escHtml(t('lblLengthUnit')) + '</span></div>' +
-                '<div class="scard-kv"><span class="scard-k">' + escHtml(t('circRemLen')) + '</span><span class="scard-v num">' + escHtml(formatNum(remLen)) + ' ' + escHtml(t('lblLengthUnit')) + '</span></div>' +
-                cInfo.datesRowsHtml +
-              '</div>' +
-            '</div>';
-
-          return (
-            '<div class="acc-item" data-acc-level="circuit">' +
-              '<div class="acc-head" data-acc-toggle="1">' +
-                '<div class="acc-head-main">' +
-                  '<div class="acc-code">' + escHtml(tp) + '</div>' +
-                  (cInfo.badgeHtml ? '<div class="acc-badges">' + cInfo.badgeHtml + '</div>' : '') +
-                  '<div class="acc-meta">' +
-                    '<span>' + escHtml(t('circLines')) + ': <strong>' + sortedIsos.length + '</strong></span>' +
-                    '<span>' + escHtml(t('circSpools')) + ': <strong>' + tpIndices.length + '</strong></span>' +
-                    '<span>' + escHtml(formatNum(totalLen)) + ' ' + escHtml(t('lblLengthUnit')) + '</span>' +
-                  '</div>' +
-                  '<div class="acc-progress"><div class="acc-progress-fill" style="width:' + pct + '%;"></div></div>' +
-                '</div>' +
-                '<span class="acc-chev" aria-hidden="true">▾</span>' +
-              '</div>' +
-              '<div class="acc-body">' +
-                circCard +
-                '<div class="acc-list">' + sortedIsos.map((iso) => renderIsoAccordionItem(iso, byIso.get(iso))).join('') + '</div>' +
-              '</div>' +
-            '</div>'
-          );
-        }).join('');
-
-        dom.spoolsAccordionWrap.innerHTML = '<div class="acc-list">' + html + '</div>';
+        dom.spoolsAccordionWrap.innerHTML = '<div class="acc-list">' +
+          sortedTps.map((tp) => renderTpAccordionItem(tp, byTp.get(tp),
+            { autoOpen: sortedTps.length === 1 })).join('') + '</div>';
       }
-
-      /* Spools View (kept for fallback) */
-      function renderSpoolsView(indices) {
-        const spl = state.index.spools;
-        const reqOn = state.requestMode.spools;
-        const selSet = state.selected.spools;
-
-        dom.tableColgroup.innerHTML =
-          (reqOn ? '<col style="width:54px;">' : '') +
-          '<col style="width:15%;"><col style="width:18%;"><col style="width:9%;"><col style="width:11%;"><col style="width:10%;"><col style="width:12%;"><col style="width:9%;"><col style="width:8%;"><col style="width:8%;">';
-
-        dom.tableHead.innerHTML =
-          '<tr>' +
-            (reqOn ? '<th class="col-c">' + escHtml(t('thReq')) + '</th>' : '') +
-            '<th class="col-c">' + escHtml(t('thSpoolBarcode')) + '</th>' +
-            '<th class="col-r">' + escHtml(t('thIso')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thTp')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thMatDia')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thLenPaint')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thLoc')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thSr3')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thErect')) + '</th>' +
-            '<th class="col-c">' + escHtml(t('thFw')) + '</th>' +
-          '</tr>';
-
-        const trHtml = [];
-        const cardHtml = [];
-
-        for (let i = 0; i < indices.length; i++) {
-          const idx = indices[i];
-          const barcode = getStr(spl, idx, 'barcode');
-          const iso = getStr(spl, idx, 'iso');
-          const spool = getStr(spl, idx, 'spool');
-          const tp = getStr(spl, idx, 'testpack');
-          const matrl = getStr(spl, idx, 'matrl');
-          const dia = getStr(spl, idx, 'dia');
-          const len = getNum(spl, idx, 'length_m');
-          const paint = getStr(spl, idx, 'paint');
-          const loc = getStr(spl, idx, 'location');
-          const sr3No = getStr(spl, idx, 'sr3_no');
-          const sr3Date = getStr(spl, idx, 'sr3_date');
-          const erected = getStr(spl, idx, 'erected_date');
-          const fwTotal = getNum(spl, idx, 'fw_total');
-          const fwDone = getNum(spl, idx, 'fw_done');
-
-          const st = getSpoolStatus(spl, idx);
-          const isSel = selSet.has(idx);
-
-          const rowCls = isSel
-            ? 'row-selected'
-            : (st.place === 'site' ? 'row-site' : (st.place === 'laydown' ? 'row-laydown' : '')) +
-              (reqOn && !st.requestable ? ' row-disabled-req' : '');
-
-          const locBadge = st.place === 'site'
-            ? '<span class="badge badge-green" title="' + escAttr(loc || t('pillSite')) + '">' + escHtml(loc || t('pillSite')) + '</span>'
-            : (st.place === 'laydown'
-              ? '<span class="badge badge-amber" title="' + escAttr(loc || t('pillLaydown')) + '">' + escHtml(loc || t('pillLaydown')) + '</span>'
-              : '<span class="badge badge-slate">—</span>');
-
-          const erectBadge = st.isErected
-            ? '<span class="badge badge-blue">' + escHtml(t('pillErected')) + '</span><div class="cell-sub mono ltr">' + escHtml(erected) + '</div>'
-            : '<span class="cell-sub">—</span>';
-
-          let weldHtml = '<span class="cell-sub">—</span>';
-          if (fwTotal !== null || fwDone !== null) {
-            const done = fwDone || 0;
-            const tot = fwTotal || 0;
-            const pct = tot > 0 ? Math.min(100, Math.round((done / tot) * 100)) : 0;
-            const wCls = tot > 0 && done >= tot ? 'badge-green' : (done > 0 ? 'badge-amber' : 'badge-slate');
-            weldHtml =
-              '<div class="weld-box">' +
-                '<span class="badge ' + wCls + ' mono ltr">' + done + ' / ' + tot + '</span>' +
-                (tot > 0 ? '<div class="weld-bar"><div class="weld-fill' + (done < tot ? ' partial' : '') + '" style="width:' + pct + '%;"></div></div>' : '') +
-              '</div>';
-          }
-
-          const chkHtml = reqOn
-            ? '<div class="chk-wrap" title="' + escAttr(st.requestable ? '' : st.lockReason) + '">' +
-                '<input type="checkbox" class="row-chk" data-idx="' + idx + '"' + (isSel ? ' checked' : '') + (!st.requestable ? ' disabled' : '') + ' />' +
-              '</div>' +
-              (!st.requestable ? '<span class="lock-note">' + escHtml(st.place === 'site' ? t('lblOnSiteLock') : '—') + '</span>' : '')
-            : '';
-
-          trHtml.push(
-            '<tr class="' + rowCls + '">' +
-              (reqOn ? '<td class="col-c">' + chkHtml + '</td>' : '') +
-              '<td class="col-c">' +
-                '<div class="cell-main mono ltr" style="color:var(--accent);">' + escHtml(disp(spool)) + '</div>' +
-                '<div class="cell-sub mono ltr"><span style="color:var(--text-muted); font-weight:600;">Barcode: </span>' + escHtml(disp(barcode)) + '</div>' +
-              '</td>' +
-              '<td class="col-r mono ltr cell-main">' + escHtml(disp(iso)) + '</td>' +
-              '<td class="col-c mono ltr">' + escHtml(disp(tp)) + '</td>' +
-              '<td class="col-c"><div class="cell-main">' + escHtml(disp(matrl)) + '</div><div class="cell-sub mono ltr">' + escHtml(disp(dia)) + '</div></td>' +
-              '<td class="col-c"><div class="num">' + (len !== null ? escHtml(formatNum(len)) + ' ' + escHtml(t('lblLengthUnit')) : '—') + '</div><div class="cell-sub">' + escHtml(disp(paint)) + '</div></td>' +
-              '<td class="col-c">' + locBadge + '</td>' +
-              '<td class="col-c"><div class="mono ltr">' + escHtml(disp(sr3No)) + '</div>' + (sr3Date ? '<div class="cell-sub mono ltr">' + escHtml(sr3Date) + '</div>' : '') + '</td>' +
-              '<td class="col-c">' + erectBadge + '</td>' +
-              '<td class="col-c">' + weldHtml + '</td>' +
-            '</tr>'
-          );
-
-          // Mobile Card: Clear Spool No. + Barcode together, NO Area, NO Line, FW لحامات
-          cardHtml.push(
-            '<div class="item-card ' + rowCls + '">' +
-              '<div class="card-top">' +
-                '<div class="card-title-group">' +
-                  (reqOn ? '<div style="padding-top:2px;">' + chkHtml + '</div>' : '') +
-                  '<div>' +
-                    '<div class="spool-id-row">' +
-                      '<span class="spool-pill">' + escHtml(disp(spool)) + '</span>' +
-                      '<span class="barcode-pill"><span style="color:var(--text-muted); font-weight:600;">Barcode:</span> ' + escHtml(disp(barcode)) + '</span>' +
-                    '</div>' +
-                    '<div class="cell-sub mono ltr">' + escHtml(disp(iso)) + '</div>' +
-                  '</div>' +
-                '</div>' +
-                locBadge +
-              '</div>' +
-              '<div class="card-grid">' +
-                '<div class="kv"><span class="kv-k">Test Pack</span><span class="kv-v mono ltr">' + escHtml(disp(tp)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thMatDia')) + '</span><span class="kv-v">' + escHtml(disp(matrl)) + ' · ' + escHtml(disp(dia)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thLenPaint')) + '</span><span class="kv-v">' + (len !== null ? escHtml(formatNum(len)) + ' ' + escHtml(t('lblLengthUnit')) : '—') + ' · ' + escHtml(disp(paint)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thSr3')) + '</span><span class="kv-v mono ltr">' + escHtml(disp(sr3No)) + (sr3Date ? ' (' + escHtml(sr3Date) + ')' : '') + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thErect')) + '</span><span class="kv-v">' + (st.isErected ? escHtml(t('pillErected')) + ' (' + escHtml(erected) + ')' : '—') + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thFw')) + '</span><span class="kv-v mono ltr">' + (fwTotal !== null || fwDone !== null ? escHtml((fwDone || 0) + ' / ' + (fwTotal || 0)) : '—') + '</span></div>' +
-              '</div>' +
-            '</div>'
-          );
-        }
-
-        dom.tableBody.innerHTML = trHtml.join('');
-        dom.cardsList.innerHTML = cardHtml.join('');
-      }
-
-      function renderPaintingView(indices) {
-        const mat = state.index.material;
-        const selSet = state.selected.painting;
-
-        const uomTotals = {};
-        for (let i = 0; i < state.filteredRows.length; i++) {
-          const rIdx = state.filteredRows[i];
-          if (isTruthyPaintable(getRawCell(mat, rIdx, 'paintable'))) {
-            const q = getNum(mat, rIdx, 'qty');
-            const u = getStr(mat, rIdx, 'uom') || 'QTY';
-            if (q !== null) uomTotals[u] = (uomTotals[u] || 0) + q;
-          }
-        }
-
-        dom.tableColgroup.innerHTML =
-          '<col style="width:54px;"><col style="width:7%;"><col style="width:10%;"><col style="width:14%;"><col style="width:10%;"><col style="width:10%;"><col style="width:24%;"><col style="width:10%;"><col style="width:7%;"><col style="width:8%;">';
-
-        dom.tableHead.innerHTML =
-          '<tr>' +
-            '<th class="col-c">' + escHtml(t('thSel')) + '</th>' +
-            '<th class="col-c">Area</th>' +
-            '<th class="col-c">Test Pack</th>' +
-            '<th class="col-r">Line / ISO</th>' +
-            '<th class="col-c">Qty <span class="qty-head-total ltr">' + escHtml(formatUomTotals(uomTotals)) + '</span></th>' +
-            '<th class="col-c">Ident Code</th>' +
-            '<th class="col-r">' + escHtml(t('thFullDesc')) + '</th>' +
-            '<th class="col-c">Paint System</th>' +
-            '<th class="col-c">Dia</th>' +
-            '<th class="col-c">' + escHtml(t('thPaintStatus')) + '</th>' +
-          '</tr>';
-
-        const trHtml = [];
-        const cardHtml = [];
-
-        for (let i = 0; i < indices.length; i++) {
-          const idx = indices[i];
-          const area = getStr(mat, idx, 'area');
-          const tp = getStr(mat, idx, 'testpack');
-          const line = getStr(mat, idx, 'line');
-          const iso = getStr(mat, idx, 'iso');
-          const qty = getNum(mat, idx, 'qty');
-          const uom = getStr(mat, idx, 'uom');
-          const ident = getStr(mat, idx, 'ident');
-          const descShort = getStr(mat, idx, 'desc_short');
-          const desc = getStr(mat, idx, 'desc');
-          const paint = getStr(mat, idx, 'paint');
-          const dia = formatDia(getStr(mat, idx, 'dia1'), getStr(mat, idx, 'dia2'));
-          const canSelect = isTruthyPaintable(getRawCell(mat, idx, 'paintable'));
-          const isSel = selSet.has(idx);
-
-          const rowCls = isSel ? 'row-selected' : (!canSelect ? 'row-disabled-req' : '');
-          const chkHtml = '<div class="chk-wrap"><input type="checkbox" class="row-chk" data-idx="' + idx + '"' + (isSel ? ' checked' : '') + (!canSelect ? ' disabled' : '') + ' /></div>';
-          const paintBadge = canSelect
-            ? '<span class="badge badge-purple">' + escHtml(t('pillPaintable')) + '</span>'
-            : '<span class="badge badge-slate">' + escHtml(t('pillNotPaintable')) + '</span>';
-
-          trHtml.push(
-            '<tr class="' + rowCls + '">' +
-              '<td class="col-c">' + chkHtml + '</td>' +
-              '<td class="col-c">' + escHtml(disp(area)) + '</td>' +
-              '<td class="col-c mono ltr">' + escHtml(disp(tp)) + '</td>' +
-              '<td class="col-r mono ltr cell-main">' + escHtml(disp(iso || line)) + '</td>' +
-              '<td class="col-c num"><strong>' + escHtml(formatNum(qty)) + '</strong> <span class="cell-sub">' + escHtml(uom) + '</span></td>' +
-              '<td class="col-c mono ltr">' + escHtml(disp(ident)) + '</td>' +
-              '<td class="col-r desc-cell"><div class="cell-main">' + escHtml(disp(descShort)) + '</div>' + (desc && desc !== descShort ? '<div class="cell-sub">' + escHtml(desc) + '</div>' : '') + '</td>' +
-              '<td class="col-c"><span class="badge badge-purple">' + escHtml(disp(paint)) + '</span></td>' +
-              '<td class="col-c mono ltr">' + escHtml(dia) + '</td>' +
-              '<td class="col-c">' + paintBadge + '</td>' +
-            '</tr>'
-          );
-
-          cardHtml.push(
-            '<div class="item-card ' + rowCls + '">' +
-              '<div class="card-top">' +
-                '<div class="card-title-group">' +
-                  '<div style="padding-top:2px;">' + chkHtml + '</div>' +
-                  '<div><div class="cell-main">' + escHtml(disp(descShort)) + '</div><div class="cell-sub mono ltr">' + escHtml(disp(iso || line)) + '</div></div>' +
-                '</div>' +
-                paintBadge +
-              '</div>' +
-              '<div class="card-grid">' +
-                '<div class="kv full"><span class="kv-k">' + escHtml(t('thDesc')) + '</span><span class="kv-v">' + escHtml(disp(desc || descShort)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">Area / TP</span><span class="kv-v mono ltr">' + escHtml(disp(area)) + ' / ' + escHtml(disp(tp)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">' + escHtml(t('thQty')) + '</span><span class="kv-v num">' + escHtml(formatNum(qty)) + ' ' + escHtml(uom) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">Ident</span><span class="kv-v mono ltr">' + escHtml(disp(ident)) + '</span></div>' +
-                '<div class="kv"><span class="kv-k">Paint / Dia</span><span class="kv-v">' + escHtml(disp(paint)) + ' · ' + escHtml(dia) + '</span></div>' +
-              '</div>' +
-            '</div>'
-          );
-        }
-
-        dom.tableBody.innerHTML = trHtml.join('');
-        dom.cardsList.innerHTML = cardHtml.join('');
+      function renderTpOnlyAccordion(tps) {
+        state.lazyGroups.clear();
+        dom.spoolsAccordionWrap.innerHTML = '<div class="acc-list">' +
+          tps.map((tp) => renderTpAccordionItem(tp, [], { autoOpen: tps.length === 1 })).join('') + '</div>';
       }
 
       /* =====================================================================
@@ -5879,29 +6065,36 @@
         return (
           '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
           '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
-            '<fonts count="5">' +
+            '<fonts count="7">' +
               '<font><sz val="11"/><color rgb="FF0F172A"/><name val="Calibri"/></font>' +
               '<font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font>' +
               '<font><b/><sz val="11"/><color rgb="FF0F172A"/><name val="Calibri"/></font>' +
               '<font><b/><sz val="14"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font>' +
               '<font><b/><sz val="12"/><color rgb="FF0F172A"/><name val="Calibri"/></font>' +
+              '<font><b/><sz val="22"/><color rgb="FFB25E25"/><name val="Tw Cen MT"/><family val="2"/></font>' +
+              '<font><b/><sz val="22"/><color rgb="FF000000"/><name val="Tw Cen MT"/><family val="2"/></font>' +
             '</fonts>' +
-            '<fills count="5">' +
+            '<fills count="6">' +
               '<fill><patternFill patternType="none"/></fill>' +
               '<fill><patternFill patternType="gray125"/></fill>' +
               '<fill><patternFill patternType="solid"><fgColor rgb="FF1E3A5F"/><bgColor indexed="64"/></patternFill></fill>' +
               '<fill><patternFill patternType="solid"><fgColor rgb="FFDBEAFE"/><bgColor indexed="64"/></patternFill></fill>' +
               '<fill><patternFill patternType="solid"><fgColor rgb="FFF1F5F9"/><bgColor indexed="64"/></patternFill></fill>' +
+              '<fill><patternFill patternType="solid"><fgColor rgb="FFA9CE91"/><bgColor indexed="64"/></patternFill></fill>' +
             '</fills>' +
-            '<borders count="2">' +
+            '<borders count="3">' +
               '<border><left/><right/><top/><bottom/><diagonal/></border>' +
               '<border>' +
                 '<left style="thin"><color rgb="FFCBD5E1"/></left><right style="thin"><color rgb="FFCBD5E1"/></right>' +
                 '<top style="thin"><color rgb="FFCBD5E1"/></top><bottom style="thin"><color rgb="FFCBD5E1"/></bottom><diagonal/>' +
               '</border>' +
+              '<border>' +
+                '<left style="thin"><color rgb="FF000000"/></left><right style="thin"><color rgb="FF000000"/></right>' +
+                '<top style="thin"><color rgb="FF000000"/></top><bottom style="thin"><color rgb="FF000000"/></bottom><diagonal/>' +
+              '</border>' +
             '</borders>' +
             '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>' +
-            '<cellXfs count="7">' +
+            '<cellXfs count="12">' +
               '<xf numFmtId="0" fontId="0" fillId="0" borderId="1" xfId="0" applyBorder="1" applyAlignment="1"><alignment vertical="center"/></xf>' +
               '<xf numFmtId="0" fontId="1" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center" wrapText="1"/></xf>' +
               '<xf numFmtId="0" fontId="2" fillId="3" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
@@ -5909,20 +6102,69 @@
               '<xf numFmtId="0" fontId="3" fillId="2" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
               '<xf numFmtId="0" fontId="4" fillId="3" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
               '<xf numFmtId="0" fontId="2" fillId="4" borderId="1" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment horizontal="left" vertical="center"/></xf>' +
+              '<xf numFmtId="0" fontId="5" fillId="5" borderId="2" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center"/></xf>' +
+              '<xf numFmtId="0" fontId="5" fillId="5" borderId="2" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>' +
+              '<xf numFmtId="0" fontId="6" fillId="0" borderId="2" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment vertical="center"/></xf>' +
+              '<xf numFmtId="0" fontId="6" fillId="0" borderId="2" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf>' +
+              '<xf numFmtId="0" fontId="6" fillId="0" borderId="2" xfId="0" applyFont="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf>' +
             '</cellXfs>' +
+            '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>' +
+            '<dxfs count="0"/>' +
           '</styleSheet>'
         );
       }
 
       function wrapWorkbookFiles(sheetName, sheetXml) {
         const safeName = String(sheetName || 'Sheet1').replace(/[\\/*?:[\]]/g, '').slice(0, 31) || 'Sheet1';
+        // Excel-strict structure (matches LibreOffice/Excel output, verified
+        // opening on Ahmed's phone 2026-12-19): shared strings instead of
+        // inlineStr, dimension, workbook views/calcPr, filter defined name,
+        // docProps. Minimal inlineStr workbooks triggered Excel "recover".
+        const shared = [];
+        const sharedIndex = new Map();
+        let sharedCount = 0;
+        let xml = String(sheetXml).replace(
+          /<c r="([A-Z]+\d+)" t="inlineStr"( s="\d+")?><is><t(?: xml:space="preserve")?>([\s\S]*?)<\/t><\/is><\/c>/g,
+          (m, ref, style, text) => {
+            sharedCount++;
+            if (!sharedIndex.has(text)) { sharedIndex.set(text, shared.length); shared.push(text); }
+            return '<c r="' + ref + '" t="s"' + (style || '') + '><v>' + sharedIndex.get(text) + '</v></c>';
+          }
+        );
+        if (!/<dimension /.test(xml)) {
+          let maxCol = 1, maxRow = 1;
+          for (const m of xml.matchAll(/<c r="([A-Z]+)(\d+)"/g)) {
+            let col = 0;
+            for (const ch of m[1]) col = col * 26 + (ch.charCodeAt(0) - 64);
+            if (col > maxCol) maxCol = col;
+            if (Number(m[2]) > maxRow) maxRow = Number(m[2]);
+          }
+          const dim = '<dimension ref="A1:' + colLetter(maxCol - 1) + maxRow + '"/>';
+          xml = xml.includes('</sheetPr>')
+            ? xml.replace('</sheetPr>', '</sheetPr>' + dim)
+            : xml.replace(/(<worksheet[^>]*>)/, '$1' + dim);
+        }
+        const filterMatch = xml.match(/<autoFilter ref="([A-Z]+)(\d+):([A-Z]+)(\d+)"/);
+        const definedNames = filterMatch
+          ? '<definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">\'' +
+            safeName.replace(/'/g, "''") + '\'!$' + filterMatch[1] + '$' + filterMatch[2] + ':$' + filterMatch[3] + '$' + filterMatch[4] +
+            '</definedName></definedNames>'
+          : '';
+        const nowIso = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+        const sharedStringsXml =
+          '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+          '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" count="' + sharedCount + '" uniqueCount="' + shared.length + '">' +
+          shared.map((t) => '<si><t xml:space="preserve">' + t + '</t></si>').join('') + '</sst>';
         return buildZipBlob([
-          { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>' },
-          { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
-          { name: 'xl/workbook.xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="' + escXml(safeName) + '" sheetId="1" r:id="rId1"/></sheets></workbook>' },
-          { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+          { name: '[Content_Types].xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/><Override PartName="/xl/sharedStrings.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sharedStrings+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/></Types>' },
+          { name: '_rels/.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/></Relationships>' },
+          { name: 'docProps/core.xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:creator>Ahmed Fares</dc:creator><cp:lastModifiedBy>Ahmed Fares</cp:lastModifiedBy><dcterms:created xsi:type="dcterms:W3CDTF">' + nowIso + '</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">' + nowIso + '</dcterms:modified></cp:coreProperties>' },
+          { name: 'docProps/app.xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"><Application>Microsoft Excel</Application><DocSecurity>0</DocSecurity><ScaleCrop>false</ScaleCrop><Company></Company><LinksUpToDate>false</LinksUpToDate><SharedDoc>false</SharedDoc><HyperlinksChanged>false</HyperlinksChanged><AppVersion>16.0300</AppVersion></Properties>' },
+          { name: 'xl/workbook.xml', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><fileVersion appName="xl" lastEdited="7" lowestEdited="7" rupBuild="27028"/><workbookPr defaultThemeVersion="166925"/><bookViews><workbookView xWindow="0" yWindow="0" windowWidth="16384" windowHeight="8192" activeTab="0"/></bookViews><sheets><sheet name="' + escXml(safeName) + '" sheetId="1" state="visible" r:id="rId1"/></sheets>' + definedNames + '<calcPr calcId="191029" fullCalcOnLoad="1"/></workbook>' },
+          { name: 'xl/_rels/workbook.xml.rels', content: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/sharedStrings" Target="sharedStrings.xml"/></Relationships>' },
           { name: 'xl/styles.xml', content: buildSharedStylesXml() },
-          { name: 'xl/worksheets/sheet1.xml', content: sheetXml }
+          { name: 'xl/sharedStrings.xml', content: sharedStringsXml },
+          { name: 'xl/worksheets/sheet1.xml', content: xml }
         ]);
       }
 
@@ -5950,7 +6192,7 @@
           for (let c = 0; c < headers.length; c++) {
             const ref = colLetter(c) + excelRowNum;
             if (c === opts.totalLabelCol) cells.push('<c r="' + ref + '" t="inlineStr" s="2"><is><t>' + escXml(opts.totalLabel || 'TOTAL') + '</t></is></c>');
-            else if (c === opts.totalSumCol) cells.push('<c r="' + ref + '" s="2"><f>SUM(' + colLetter(c) + firstDataRow + ':' + colLetter(c) + lastDataRow + ')</f></c>');
+            else if (c === opts.totalSumCol) { const totalVal = dataRows.reduce((sum, r) => sum + (typeof r[c] === 'number' && Number.isFinite(r[c]) ? r[c] : 0), 0); cells.push('<c r="' + ref + '" s="2"><f>SUM(' + colLetter(c) + firstDataRow + ':' + colLetter(c) + lastDataRow + ')</f><v>' + totalVal + '</v></c>'); }
             else cells.push('<c r="' + ref + '" s="2"/>');
           }
           sheetRows.push('<row r="' + excelRowNum + '" ht="24" customHeight="1">' + cells.join('') + '</row>');
@@ -6199,31 +6441,84 @@
         showToast(t('toastExportMir')(mirLabel, rows.length), 'success');
       }
 
+
+      /* Painting export: exact copy of Ahmed's South Valves sheet format
+         (columns, colours, font, borders, alignment, sizes, freeze, filter).
+         Only the external file name stays as currently used. */
+      function createPaintingXlsxBlob(rows) {
+        const headers = ['Area ', 'Test Pack Number', 'Line Number', 'QTY', 'Ident Code', 'Paint System ', 'Painting Date', 'Release  Date'];
+        const colWidths = [12, 77.140625, 78.7109375, 14.42578125, 23.42578125, 15.140625, 17.7109375, 16.85546875, 9.140625];
+        const colsXml = '<cols>' + colWidths.map((w, i) => '<col min="' + (i + 1) + '" max="' + (i + 1) + '" width="' + w + '" customWidth="1"/>').join('') + '</cols>';
+        const lastRow = 2 + rows.length;
+        const sheetRows = [];
+        // Header row 1 (merged down to row 2 except QTY), style 7/8
+        sheetRows.push('<row r="1" ht="61.5" customHeight="1">' + headers.map((h, c) =>
+          '<c r="' + colLetter(c) + '1" t="inlineStr" s="8"><is><t xml:space="preserve">' + escXml(h) + '</t></is></c>').join('') + '</row>');
+        // Row 2: merged header cells + QTY total under QTY
+        const row2 = [];
+        for (let c = 0; c < 8; c++) {
+          if (c === 3) { const totalQty = rows.reduce((sum, r) => sum + (typeof r[3] === 'number' && Number.isFinite(r[3]) ? r[3] : 0), 0); row2.push('<c r="D2" s="10"><f>SUM(D3:D' + Math.max(3, lastRow) + ')</f><v>' + totalQty + '</v></c>'); }
+          else row2.push('<c r="' + colLetter(c) + '2" s="8"/>');
+        }
+        sheetRows.push('<row r="2" ht="61.5" customHeight="1">' + row2.join('') + '</row>');
+        for (let r = 0; r < rows.length; r++) {
+          const row = rows[r];
+          const rn = r + 3;
+          const cells = [];
+          for (let c = 0; c < 8; c++) {
+            const ref = colLetter(c) + rn;
+            const val = row[c];
+            const style = c === 3 ? '10' : '9';
+            if (val === null || val === undefined || val === '') cells.push('<c r="' + ref + '" s="' + style + '"/>');
+            else if (typeof val === 'number' && Number.isFinite(val)) cells.push('<c r="' + ref + '" s="' + style + '"><v>' + val + '</v></c>');
+            else cells.push('<c r="' + ref + '" t="inlineStr" s="' + style + '"><is><t xml:space="preserve">' + escXml(val) + '</t></is></c>');
+          }
+          sheetRows.push('<row r="' + rn + '" ht="61.5" customHeight="1">' + cells.join('') + '</row>');
+        }
+        const merges = ['A1:A2', 'B1:B2', 'C1:C2', 'E1:E2', 'F1:F2', 'G1:G2', 'H1:H2'];
+        const sheetXml =
+          '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+          '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+            '<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr>' +
+            '<sheetViews><sheetView view="pageBreakPreview" zoomScale="60" zoomScaleNormal="130" workbookViewId="0">' +
+              '<pane xSplit="3" ySplit="2" topLeftCell="D3" activePane="bottomRight" state="frozen"/>' +
+              '<selection pane="topRight" activeCell="E1" sqref="E1"/><selection pane="bottomLeft" activeCell="A3" sqref="A3"/><selection pane="bottomRight" activeCell="D3" sqref="D3"/>' +
+            '</sheetView></sheetViews>' +
+            '<sheetFormatPr defaultRowHeight="15"/>' + colsXml +
+            '<sheetData>' + sheetRows.join('') + '</sheetData>' +
+            '<autoFilter ref="A2:H' + Math.max(2, lastRow) + '"/>' +
+            '<mergeCells count="' + merges.length + '">' + merges.map((m) => '<mergeCell ref="' + m + '"/>').join('') + '</mergeCells>' +
+            '<pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/>' +
+            '<pageSetup paperSize="9" orientation="portrait" fitToHeight="0"/>' +
+          '</worksheet>';
+        return wrapWorkbookFiles('Sheet1', sheetXml);
+      }
+
       function exportPaintingSelection() {
         const mat = state.index.material;
         const selIndices = Array.from(state.selected.material);
-        const headers = ['Area', 'Test Pack', 'Line Number', 'Qty', 'Ident Code', 'Description', 'Paint System', 'Dia', 'Painting Date', 'Release Date'];
+
         const rows = [];
+        const exportedIdx = [];
         for (const idx of selIndices) {
           if (!isTruthyPaintable(getRawCell(mat, idx, 'paintable'))) continue;
+          exportedIdx.push(idx);
           const qty = getNum(mat, idx, 'qty');
-          const dia = formatDia(getStr(mat, idx, 'dia1'), getStr(mat, idx, 'dia2'));
+          const areaRaw = getStr(mat, idx, 'unit') || getStr(mat, idx, 'area');
+          const areaMatch = areaRaw.match(/^1?([A-Z]\d{2})/);
           rows.push([
-            getStr(mat, idx, 'area'),
+            areaMatch ? areaMatch[1] : areaRaw.replace(/^1(?=[A-Z])/, ''),
             getStr(mat, idx, 'testpack'),
-            getStr(mat, idx, 'line'),
+            getStr(mat, idx, 'iso') || getStr(mat, idx, 'line'),
             qty !== null ? qty : '',
             getStr(mat, idx, 'ident'),
-            getStr(mat, idx, 'desc_short'),
             getStr(mat, idx, 'paint'),
-            dia === '—' ? '' : dia,
             '', ''
           ]);
         }
         if (rows.length === 0) { showToast(t('toastNothingPaint'), 'warn'); return; }
-        downloadBlob(createXlsxBlob('Painting', headers, rows, { topTotalRow: true, totalLabelCol: 2, totalLabel: 'Total Qty', totalSumCol: 3 }), 'Painting_List_' + todayStamp() + '.xlsx');
-        state.selected.material.clear();
-        state.reqQuantities.clear();
+        downloadBlob(createPaintingXlsxBlob(rows), 'Painting_List_' + todayStamp() + '.xlsx');
+        for (const idx of exportedIdx) { state.selected.material.delete(idx); state.reqQuantities.delete(idx); }
         updateActionButtons();
         if (state.filteredRows.length > 0) renderRows();
         showToast(t('toastExportPnt')(rows.length), 'success');
@@ -6238,11 +6533,13 @@
           const mat = state.index.material;
           const headers = ['Area', 'Test Pack', 'ISO', 'Ident Code', 'Description', 'Dia', 'Qty', 'UoM'];
           const rows = [];
+          const exportedIdx = [];
           for (const idx of selIndices) {
             const st = getMaterialStatus(mat, idx);
             if (!st.requestable) continue;
             const chosenQty = getChosenReqQty(idx, st.reqQty);
             if (chosenQty <= 0) continue;
+            exportedIdx.push(idx);
             const dia = formatDia(getStr(mat, idx, 'dia1'), getStr(mat, idx, 'dia2'));
             rows.push([
               getStr(mat, idx, 'area'),
@@ -6257,8 +6554,7 @@
           }
           if (rows.length === 0) { showToast(t('toastExportZero'), 'warn'); return; }
           downloadBlob(createXlsxBlob('Material Request', headers, rows), 'Material_Request_' + todayStamp() + '.xlsx');
-          state.selected.material.clear();
-          state.reqQuantities.clear();
+          for (const idx of exportedIdx) { state.selected.material.delete(idx); state.reqQuantities.delete(idx); }
           updateActionButtons();
           if (state.filteredRows.length > 0) renderRows();
           showToast(t('toastExportMat')(rows.length), 'success');
@@ -6292,10 +6588,12 @@
         if (requestBy) writePref('status_req_by', requestBy);
 
         const rows = [];
+        const exportedIdx = [];
         let seq = 1;
         for (const idx of selIndices) {
           const st = getSpoolStatus(spl, idx);
           if (!st.requestable) continue;
+          exportedIdx.push(idx);
           rows.push([
             seq++,
             getStr(spl, idx, 'iso') || getStr(spl, idx, 'line'),
@@ -6308,7 +6606,7 @@
         if (rows.length === 0) return;
         downloadBlob(createTsrXlsxBlob(requestBy, tsrDate, rows), 'TSR_Spool_Request_' + tsrDate + '.xlsx');
         dom.tsrModal.classList.remove('open');
-        state.selected.spools.clear();
+        for (const idx of exportedIdx) state.selected.spools.delete(idx);
         updateActionButtons();
         if (state.filteredRows.length > 0) renderRows();
         showToast(t('toastExportSpl')(rows.length), 'success');
@@ -6354,16 +6652,17 @@
           const m = b.meta || {};
           const sources = extractSourcesList(b);
           const rows = [
-            ['Last Update', getLastUpdateDisplay(b)],
-            ['data_date', m.data_date || '—'],
-            ['generated_at', m.generated_at || '—'],
-            ['Material', state.index ? state.index.material.rows.length.toLocaleString('en-US') : '—'],
-            ['Spools', state.index ? state.index.spools.rows.length.toLocaleString('en-US') : '—'],
-            ['Paintable', state.index ? state.index.paintableCount.toLocaleString('en-US') : '—']
+            [t('lastUpdate').replace(/:$/, ''), getLastUpdateDisplay(b)],
+            [t('srcDataDate'), m.data_date ? fmtDate(m.data_date) : '—'],
+            [t('srcAppVersion'), 'v' + APP_VERSION],
+            [t('srcMaterial'), state.index ? state.index.material.rows.length.toLocaleString('en-US') : '—'],
+            [t('srcSpools'), state.index ? state.index.spools.rows.length.toLocaleString('en-US') : '—'],
+            [t('srcWelds'), state.index ? state.index.welds.rows.length.toLocaleString('en-US') : '—'],
+            [t('srcCircuits'), state.index ? state.index.circuits.rows.length.toLocaleString('en-US') : '—']
           ];
-          for (const s of sources) rows.push([s.name, s.date]);
-          if (state.lastSyncError) rows.push(['Last Sync Note', state.lastSyncError]);
-          dom.sourcesModalBody.innerHTML = '<div>' + rows.map(([k, v]) => '<div class="info-row"><span>' + escHtml(k) + '</span><strong class="ltr">' + escHtml(v) + '</strong></div>').join('') + '</div>';
+          for (const src of sources) rows.push([src.name, src.date]);
+          if (state.lastSyncError) rows.push([t('srcLastSync'), state.lastSyncError]);
+          dom.sourcesModalBody.innerHTML = '<div>' + rows.map(([k, v]) => '<div class="info-row"><span>' + escHtml(k) + '</span><strong class="ltr num">' + escHtml(v) + '</strong></div>').join('') + '</div>';
         }
         dom.sourcesModal.classList.add('open');
       }
@@ -6672,6 +6971,23 @@
       dom.spoolsAccordionWrap.addEventListener('change', handleCheckChange);
 
       dom.spoolsAccordionWrap.addEventListener('click', (e) => {
+        const navBtn = e.target.closest('[data-nav-mode]');
+        if (navBtn) {
+          e.preventDefault();
+          const mode = navBtn.dataset.navMode;
+          const val = navBtn.dataset.navVal;
+          state.activeTab = 'spools';
+          state.searchMode.spools = mode;
+          if (mode === 'testpack') state.addedTestpacks.spools = [val];
+          else if (mode === 'iso') state.addedIsos.spools = [val];
+          state.queries.spools = '';
+          dom.searchInput.value = '';
+          hideSuggestions();
+          updateTabUI();
+          runSearch();
+          if (dom.resultsArea.scrollIntoView) dom.resultsArea.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
         if (e.target.closest('[data-stop-acc]') || e.target.closest('.row-chk')) return;
         const head = e.target.closest('[data-acc-toggle]');
         if (!head) return;
@@ -6680,22 +6996,29 @@
         const willOpen = !item.classList.contains('open');
         const parentList = item.parentElement;
         if (willOpen && parentList) {
-          // Single-open accordion per level
           Array.from(parentList.children).forEach((sib) => {
             if (sib !== item && sib.classList.contains('acc-item')) sib.classList.remove('open');
           });
         }
         item.classList.toggle('open', willOpen);
-        // Lazy-render full spool card on first open
-        if (willOpen && item.dataset.accLevel === 'spool') {
+        if (willOpen) {
           const body = item.querySelector(':scope > .acc-body');
           if (body && !body.innerHTML.trim()) {
-            body.innerHTML = renderFullSpoolCardHtml(Number(item.dataset.splIdx));
+            if (item.dataset.accLevel === 'spool') {
+              body.innerHTML = renderSpoolDetailsHtml(Number(item.dataset.splIdx), item.dataset.standalone === '1');
+            } else if (item.dataset.lazyId) {
+              body.innerHTML = renderLazyBody(item.dataset.lazyId);
+            }
           }
         }
       });
 
       dom.btnApplyAppUpdate.addEventListener('click', applyPendingAppUpdate);
+      dom.btnPostponeAppUpdate.addEventListener('click', () => {
+        if (state.pendingAppUpdate) writePref(DEFERRED_APP_KEY, String(state.pendingAppUpdate.version));
+        dom.appUpdateBar.classList.remove('visible');
+        showToast(t('updateDeferredToast'), 'success');
+      });
 
       const syncStepperInputs = (idx, nextVal) => {
         document.querySelectorAll('.qty-step-input[data-qty-input="' + idx + '"]').forEach((inp) => { inp.value = nextVal; });
@@ -6733,8 +7056,19 @@
       dom.btnLoadMore.addEventListener('click', () => { state.renderedLimit += PAGE_SIZE; renderRows(); });
       dom.btnLoadAll.addEventListener('click', () => { state.renderedLimit = state.filteredRows.length; renderRows(); });
 
-      dom.btnRefresh.addEventListener('click', () => fetchRemoteBundle(false));
-      dom.btnRetryFetch.addEventListener('click', () => fetchRemoteBundle(false));
+      dom.btnRefresh.addEventListener('click', () => fetchRemoteBundle(false, true));
+      dom.linkDownloadBundle.addEventListener('click', downloadCurrentBundle);
+      dom.linkDownloadEmpty.addEventListener('click', downloadCurrentBundle);
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          if (state.activeTab !== 'material' || !state.filteredRows.length) return;
+          const useCards = window.matchMedia('(max-width: 860px)').matches;
+          if (state.lastUseCards !== null && useCards !== state.lastUseCards) renderRows();
+        }, 180);
+      });
+      dom.btnRetryFetch.addEventListener('click', () => fetchRemoteBundle(false, true));
 
       dom.fileImportInline.addEventListener('change', (e) => { handleLocalFileImport(e.target.files[0]); e.target.value = ''; });
       dom.fileImportEmpty.addEventListener('change', (e) => { handleLocalFileImport(e.target.files[0]); e.target.value = ''; });
