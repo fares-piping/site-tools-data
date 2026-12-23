@@ -2420,7 +2420,7 @@
         <span class="sources-toggle-left">
           <span id="sourcesToggleLabel">تاريخ البيانات والمصادر</span>
           <span class="source-chip" style="display:none;"><strong class="ltr" id="sourcesSummaryDate">—</strong></span>
-          <span class="source-chip"><strong class="ltr" id="appVersionChip">v2.1.2</strong></span>
+          <span class="source-chip"><strong class="ltr" id="appVersionChip">v2.1.3</strong></span>
         </span>
         <svg class="sources-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"/>
@@ -2901,6 +2901,7 @@
           toastExportPnt: (n) => 'تم تصدير ' + n + ' بند دهانات إلى Excel',
           toastExportMir: (mir, n) => 'تم استخراج ملف المير ' + mir + ' (' + n + ' بند)',
           toastNoMirRows: 'لا توجد بنود مير لاستخراجها — ابحث برقم المير أولًا',
+          toastExportFail: 'تعذر حفظ الملف — لم يتم التصدير، حاول مرة أخرى',
           toastImportOk: 'تم استيراد الحزمة وحفظها للعمل دون إنترنت',
           typeMultiTitle: 'تصفية حسب نوع الخامة',
           typeAll: 'الكل',
@@ -3143,6 +3144,7 @@
           toastExportPnt: (n) => 'Exported ' + n + ' painting items to Excel',
           toastExportMir: (mir, n) => 'Exported MIR file ' + mir + ' (' + n + ' items)',
           toastNoMirRows: 'No MIR rows to export — search by MIR number first',
+          toastExportFail: 'Could not save the file — export did not complete, please retry',
           toastImportOk: 'Bundle imported and saved for offline use',
           typeMultiTitle: 'Filter by Material Type',
           typeAll: 'All',
@@ -3230,7 +3232,7 @@
       /* =====================================================================
          2. CONSTANTS, PERSISTED PREFERENCES & STATE
          ===================================================================== */
-      const APP_VERSION = '2.1.2';
+      const APP_VERSION = '2.1.3';
       const REPO_BASE = 'https://raw.githubusercontent.com/fares-piping/site-tools-data/main/';
       const MANIFEST_URL = REPO_BASE + 'site-tools-data-manifest.json';
       const VERSION_URL = REPO_BASE + 'status-version.json';
@@ -4124,7 +4126,7 @@
               throw new Error('Bundle SHA-256 verification failed');
             }
           }
-          downloadBlob(new Blob([gzBytes], { type: 'application/gzip' }), 'site-tools-data.json.gz');
+          await downloadBlob(new Blob([gzBytes], { type: 'application/gzip' }), 'site-tools-data.json.gz');
           showToast(t('toastBundleDl'), 'success');
         } catch (err) {
           showToast((err && err.message) || 'Download error', 'error');
@@ -6289,7 +6291,30 @@
         return wrapWorkbookFiles('TSR-FORM', sheetXml);
       }
 
-      function downloadBlob(blob, filename) {
+      /* Save an exported file. Inside the Status app (Android/Windows
+         WebView) a browser blob download is silently dropped, so the file
+         is sent to the app through AndroidBridge.postMessage and the app
+         saves it into Downloads (and confirms with its own message).
+         Resolves only after the file was handed to the app / the browser
+         download was triggered; rejects if saving could not start, so
+         callers must not show a success toast or clear selections first. */
+      async function downloadBlob(blob, filename) {
+        const bridge = window.AndroidBridge;
+        if (bridge && typeof bridge.postMessage === 'function') {
+          const bytes = new Uint8Array(await blob.arrayBuffer());
+          let binary = '';
+          const CHUNK = 0x8000;
+          for (let i = 0; i < bytes.length; i += CHUNK) {
+            binary += String.fromCharCode.apply(null, bytes.subarray(i, i + CHUNK));
+          }
+          bridge.postMessage(JSON.stringify({
+            type: 'download',
+            name: filename,
+            mime: blob.type || 'application/octet-stream',
+            base64: btoa(binary)
+          }));
+          return true;
+        }
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
@@ -6297,6 +6322,7 @@
         document.body.appendChild(a);
         a.click();
         setTimeout(() => { document.body.removeChild(a); URL.revokeObjectURL(url); }, 400);
+        return true;
       }
 
       function todayStamp() {
@@ -6394,7 +6420,7 @@
         return /_sp000$/i.test(s) ? s : (s + '_SP000');
       }
 
-      function exportMirFile() {
+      async function exportMirFile() {
         if (!state.index || state.activeTab !== 'material') return;
         const mat = state.index.material;
         const sourceIndices = state.selected.material.size > 0
@@ -6437,7 +6463,9 @@
         const mirLabel = searchedTokens.length === 1 ? (firstMir || searchedTokens[0]) : (searchedTokens.join('_') || firstMir || todayStamp());
         const safeName = String(mirLabel).replace(/[\/:*?"<>|\s]+/g, '_').replace(/^_+|_+$/g, '') || todayStamp();
         const fileName = (/^mir/i.test(safeName) ? safeName : ('MIR_' + safeName)) + '.xlsx';
-        downloadBlob(createMirDetailsXlsxBlob(mirLabel, todayStamp(), rows), fileName);
+        try {
+          await downloadBlob(createMirDetailsXlsxBlob(mirLabel, todayStamp(), rows), fileName);
+        } catch (err) { showToast(t('toastExportFail'), 'error'); return; }
         showToast(t('toastExportMir')(mirLabel, rows.length), 'success');
       }
 
@@ -6494,7 +6522,7 @@
         return wrapWorkbookFiles('Sheet1', sheetXml);
       }
 
-      function exportPaintingSelection() {
+      async function exportPaintingSelection() {
         const mat = state.index.material;
         const selIndices = Array.from(state.selected.material);
 
@@ -6517,14 +6545,16 @@
           ]);
         }
         if (rows.length === 0) { showToast(t('toastNothingPaint'), 'warn'); return; }
-        downloadBlob(createPaintingXlsxBlob(rows), 'Painting_List_' + todayStamp() + '.xlsx');
+        try {
+          await downloadBlob(createPaintingXlsxBlob(rows), 'Painting_List_' + todayStamp() + '.xlsx');
+        } catch (err) { showToast(t('toastExportFail'), 'error'); return; }
         for (const idx of exportedIdx) { state.selected.material.delete(idx); state.reqQuantities.delete(idx); }
         updateActionButtons();
         if (state.filteredRows.length > 0) renderRows();
         showToast(t('toastExportPnt')(rows.length), 'success');
       }
 
-      function exportCurrentSelection() {
+      async function exportCurrentSelection() {
         const tab = state.activeTab;
         const selIndices = Array.from(state.selected[tab]);
         if (selIndices.length === 0) return;
@@ -6553,7 +6583,9 @@
             ]);
           }
           if (rows.length === 0) { showToast(t('toastExportZero'), 'warn'); return; }
-          downloadBlob(createXlsxBlob('Material Request', headers, rows), 'Material_Request_' + todayStamp() + '.xlsx');
+          try {
+            await downloadBlob(createXlsxBlob('Material Request', headers, rows), 'Material_Request_' + todayStamp() + '.xlsx');
+          } catch (err) { showToast(t('toastExportFail'), 'error'); return; }
           for (const idx of exportedIdx) { state.selected.material.delete(idx); state.reqQuantities.delete(idx); }
           updateActionButtons();
           if (state.filteredRows.length > 0) renderRows();
@@ -6580,7 +6612,7 @@
         return compact;
       }
 
-      function executeTsrExport() {
+      async function executeTsrExport() {
         const spl = state.index.spools;
         const selIndices = Array.from(state.selected.spools);
         const requestBy = dom.tsrRequestByInput.value.trim();
@@ -6604,7 +6636,9 @@
           ]);
         }
         if (rows.length === 0) return;
-        downloadBlob(createTsrXlsxBlob(requestBy, tsrDate, rows), 'TSR_Spool_Request_' + tsrDate + '.xlsx');
+        try {
+          await downloadBlob(createTsrXlsxBlob(requestBy, tsrDate, rows), 'TSR_Spool_Request_' + tsrDate + '.xlsx');
+        } catch (err) { showToast(t('toastExportFail'), 'error'); return; }
         dom.tsrModal.classList.remove('open');
         for (const idx of exportedIdx) state.selected.spools.delete(idx);
         updateActionButtons();
